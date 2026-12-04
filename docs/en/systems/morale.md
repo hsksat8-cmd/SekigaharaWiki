@@ -20,12 +20,12 @@ Morale is one of the most important factors in battle.
 
 When morale falls, troop losses can accelerate rapidly.
 
-## Version 2.8.0: Flank and Rear Engagement Penalties
+## Flank and Rear Engagement Penalties (Version 3.0.0)
 
-- **Rear engagement:** −**3.8** morale per turn
+- **Rear engagement:** −**5.3** morale per turn
 - **Flank engagement:** −**3** morale per turn
 
-Other factors can also change morale, so these values may not equal the net change during a turn. See [Flank and Rear Engagement](flank-rear-engagement.md) for the defined angle ranges and tactical restrictions.
+The rear penalty increased from 3.8 to 5.3 in V3.0.0. Western Army units whose commander-in-chief or commander dot is within the Mt. Sasao fenced area on the standard map are exempt from flank/rear engagement detection. Other factors can also change morale, so these values may not equal the net change during a turn. See [Flank and Rear Engagement](flank-rear-engagement.md) for the defined angle ranges and tactical restrictions.
 
 ## Retreat Behavior in Version 2.2.0
 

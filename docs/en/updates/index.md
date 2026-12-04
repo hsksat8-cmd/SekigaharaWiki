@@ -2,6 +2,14 @@
 
 The English version information is translated from the Japanese version information.
 
+## Version 3.0.0
+- Added six commanders and adjusted four existing commanders’ troop counts
+- Added defensive fences on Mt. Sasao and revised flank/rear engagement thresholds and morale penalties
+- Set the Ukita and Konishi units’ initial tactics to Retreat on standard-map default scenarios
+- Introduced high-score rankings and ranking data import/export
+- Increased Eastern Army troop numbers in fictional scenarios
+- [Details](v3.0.0.md)
+
 ## Version 2.8.2
 - Updated the commanders in Ōtani's forces to better reflect historical records.
 - Made minor adjustments to unit behavior.

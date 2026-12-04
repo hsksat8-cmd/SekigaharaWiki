@@ -33,8 +33,10 @@ A tactical stance does not directly modify attack power, defense, or accuracy. I
 See the [Unit Tactics Experiment](unit-tactics-experiment.md) for the comparison results.
 See [Experiments](../experiments/index.md) for all experiment results collected in one section.
 
-## Version 2.8.0: Flank and Rear Engagement
+## Flank and Rear Engagement (Version 3.0.0)
 
-When combined enemy troop strength engaging a unit from the flank reaches **20% of its own strength**, **Charge, Aggressive, and Normal** are no longer available. The default changes to **Defensive** for flank engagement and **Retreat** for rear engagement. See [Flank and Rear Engagement](flank-rear-engagement.md) for the precise sectors and morale penalties.
+When the combined remaining troop count of enemy units engaging from the relevant flank or rear direction is at least 10% of the unit’s current troop count **or at least 1,000 troops**, Charge, Aggressive, and Normal are restricted. The defaults remain Defensive for flank engagement and Retreat for rear engagement. The rear sector is 120–240° and rear engagement reduces morale by 5.3 points per turn. Western Army units whose commander-in-chief or commander dot is inside the Mt. Sasao fenced area on the standard map are exempt from flank and rear engagement detection. See [Flank and Rear Engagement](flank-rear-engagement.md).
 
 The timing of [Tokugawa Ieyasu's advance and Kobayakawa Hideaki's defection](../scenarios/historical.md) has also been adjusted to follow the historical sequence more closely.
+
+In Version 3.0.0, the initial tactical stance of the Ukita and Konishi units is Retreat in default scenarios on the standard map.

@@ -7,3 +7,5 @@ Uses the standard Sekigahara deployment. The Eastern Army starts with +3 morale.
 Version 2.8.0 adjusts the timing of **Tokugawa Ieyasu's advance** and **Kobayakawa Hideaki's defection** to follow the historical sequence more closely. This update does not specify exact turns or times for those events.
 
 If Mori Hidemoto's unit enters the battle in a what-if standard-map scenario, fighting **north of Mount Nangu** can be portrayed. See [Mori Joins](mori-joins.md).
+
+On the V3.0.0 standard map, defensive fences have been added to Mt. Sasao. Western Army units whose commander-in-chief or commander dot is inside the fenced area are exempt from flank and rear engagement detection. The Ukita and Konishi units start with the Retreat tactic in default standard-map scenarios. See [Flank and Rear Engagement](../systems/flank-rear-engagement.md).

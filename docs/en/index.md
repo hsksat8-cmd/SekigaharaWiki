@@ -12,9 +12,9 @@ Deployments, concentration of force, encirclement, defeat in detail, and central
 
 </div>
 
-## Latest: Version 2.8.2
+## Latest: Version 3.0.0
 
-This update replaces two commanders in Ōtani's forces to better reflect historical records and makes minor adjustments to unit behavior. See the [Version 2.8.2 release notes](updates/v2.8.2.md) for details.
+This release adds six commanders, defensive fences on Mt. Sasao, revised flank/rear engagement rules and initial tactics, high-score rankings, and balance changes for fictional scenarios. See the [Version 3.0.0 release notes](updates/v3.0.0.md).
 
 ## Main Features
 
@@ -32,7 +32,7 @@ This update replaces two commanders in Ōtani's forces to better reflect histori
 - Edit initial deployments, objectives, and waiting times
 - Save, import, and export groups of sub-scenarios
 - Follow real-time subtitles and commander details
-- Compare commander records, cumulative rankings, and army scores
+- Compare commander records, high-score rankings, and army scores; import and export ranking data
 - Zoom the map from 1× to 50×
 - Recreate encirclement, defeat in detail, and central breakthroughs
 

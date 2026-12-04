@@ -6,6 +6,10 @@ Scenario names below match the names shown in the game's English scenario menu.
 
 Version 2.8.0 adds a hypothetical battle **north of Mount Nangu** when Mori Hidemoto's unit participates on the standard map, adjusts the timing of Tokugawa Ieyasu's advance and Kobayakawa Hideaki's defection, and adds [Ankokuji Ekei](../commanders/western/ankokuji-ekei.md) to the Western Army.
 
+On the V3.0.0 standard map, defensive fences have been added to Mt. Sasao. Western Army units whose commander-in-chief or commander dot is inside the fenced area are exempt from flank and rear engagement detection. The Ukita and Konishi units start with the Retreat tactic in default standard-map scenarios. See [Flank and Rear Engagement](../systems/flank-rear-engagement.md).
+
+In V3.0.0, the wider rear engagement sector and increased morale penalty make large units more vulnerable in chaotic fictional battles. Eastern Army troop numbers have been increased compared with previous versions to maintain balance.
+
 ## Basic and Army Advantage
 
 | Scenario | Summary |

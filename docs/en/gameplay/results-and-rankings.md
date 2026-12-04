@@ -32,9 +32,9 @@ Starting with Version 2.7.0, unit scores normalize troop exchange by troop stren
 
 Normalizing troop exchange by starting troop strength makes it easier to compare the performance of large and small units.
 
-## Cumulative Rankings
+## High-Score Rankings
 
-Scores earned in individual battles are accumulated and shown in a ranking.
+Starting with Version 3.0.0, commander rankings are based on each commander’s highest score in an individual battle rather than the sum of scores across battles.
 
 ## Army Scores
 
@@ -45,3 +45,7 @@ Overall Eastern and Western Army scores are shown for each scenario and sub-scen
 The five highest past scores are also displayed.
 
 These features make it possible to compare not only victory and defeat, but also repeated attempts under the same conditions and the results of different deployments or orders.
+
+## Importing and Exporting Ranking Data
+
+Version 3.0.0 supports importing and exporting high-score ranking data for both armies and individual commanders. This is separate from importing and exporting sub-scenarios. The release notes do not specify the file format or how imported records are merged.

@@ -99,7 +99,7 @@ Shows or hides automatic battle captions. It does not affect battle results or l
 
 ### Battle Results
 
-Opens current battle rankings, side scores, and cumulative rankings.
+Opens current battle rankings, army scores, and high-score rankings. Starting with V3.0.0, high-score ranking data for both armies and individual commanders can be imported and exported. See [Results and Rankings](results-and-rankings.md).
 
 ### Automatic Overview button
 

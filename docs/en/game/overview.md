@@ -32,9 +32,9 @@ The best strategy changes with the battlefield and deployment.
 | Strategy | Encirclement, defeat in detail, central breakthrough |
 | Deployment editing | Drag units to change their initial positions |
 | Sub-scenarios | Save commander placement, initial objectives, and waiting times |
-| Data transfer | Import and export groups of sub-scenarios |
+| Data transfer | Import and export groups of sub-scenarios and high-score ranking data |
 | Observation support | Real-time subtitles and commander-detail switching |
-| Results | Commander records, rankings, cumulative scores, and army scores |
+| Results | Commander records, high-score rankings, and army scores |
 | Display controls | Zoom mode and 1× to 50× map magnification |
 
 ## Battle Presentation
@@ -58,3 +58,7 @@ Ctrl + left click activates a zoom mode with animated soldiers. Ctrl + mouse whe
 - [Scenario List](../scenarios/index.md)
 - [Sub-Scenarios](../gameplay/subscenarios.md)
 - [Results and Rankings](../gameplay/results-and-rankings.md)
+
+## Version 3.0.0
+
+The standard map now includes defensive fences on Mt. Sasao. Six commanders have been added, bringing the roster to 32 standard-map commanders and 10 additional expanded-map commanders (excluding user commanders). See [Commander List](../commanders/index.md) and [Version 3.0.0](../updates/v3.0.0.md).

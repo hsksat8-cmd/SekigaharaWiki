@@ -49,8 +49,10 @@ See the [Unit Tactics Experiment](../systems/unit-tactics-experiment.md) for the
 
 See [Experiments](../experiments/index.md) for all experiment results collected in one section.
 
-## Version 2.8.0: Tactics When Flanked or Attacked From Behind
+## Flank and Rear Engagement (Version 3.0.0)
 
-A unit attacked from the flank or rear is subject to tactical restrictions based on the direction and strength of the enemy contact. If enemy troops engaging from the flank total at least 20% of its strength, the unit cannot use Charge, Aggressive, or Normal. The defaults are Defensive when flanked and Retreat when engaged from the rear.
+When the combined remaining troop count of enemy units engaging from the relevant flank or rear direction is at least 10% of the unit’s current troop count **or at least 1,000 troops**, Charge, Aggressive, and Normal are restricted. The defaults remain Defensive for flank engagement and Retreat for rear engagement. The rear sector is 120–240° and rear engagement reduces morale by 5.3 points per turn. Western Army units whose commander-in-chief or commander dot is inside the Mt. Sasao fenced area on the standard map are exempt from flank and rear engagement detection. See [Flank and Rear Engagement](../systems/flank-rear-engagement.md).
 
-As a result, combinations that worked in earlier pincer-attack experiments may not remain available in the same situations in Version 2.8.0. See [Flank and Rear Engagement](../systems/flank-rear-engagement.md).
+As a result, combinations that worked in earlier pincer-attack experiments may not remain available in the same situations under Version 3.0.0 rules. See [Flank and Rear Engagement](../systems/flank-rear-engagement.md).
+
+In Version 3.0.0, the initial tactical stance of the Ukita and Konishi units is Retreat in default scenarios on the standard map.

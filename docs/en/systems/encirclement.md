@@ -35,3 +35,5 @@ See [Comprehensive Pincer Attack Experiments](../experiments/pincer/index.md) fo
 ## Version 2.8.0: Additional Effects of Flank/Rear Attacks
 
 Flank and rear engagement can now **restrict a unit's tactical stance** and reduce morale, in addition to the existing effects of encirclement. See [Flank and Rear Engagement](flank-rear-engagement.md).
+
+In V3.0.0 the rear engagement sector is 120–240° and rear engagement reduces morale by 5.3 points per turn, significantly reducing combat effectiveness. See [Flank and Rear Engagement](flank-rear-engagement.md). The defensive fence exception on the standard map must also be taken into account.
