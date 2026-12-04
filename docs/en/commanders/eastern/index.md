@@ -19,6 +19,10 @@ Additional commanders appear only in expanded-map scenarios.
 | Asano Yoshinaga | East | 6,000 | 99 | 70 | 70 | 72 | [View](asano-yoshinaga.md) |
 | Ikeda Terumasa | East | 4,500 | 98 | 68 | 72 | 74 | [View](ikeda-terumasa.md) |
 | Yamauchi Kazutoyo | East | 2,400 | 97 | 62 | 68 | 70 | [View](yamauchi-kazutoyo.md) |
+| Kato Yoshiaki | East | 3,000 | 82 | 84 | 76 | 80 | [View](kato-yoshiaki.md) |
+| Tanaka Yoshimasa | East | 3,000 | 78 | 74 | 78 | 82 | [View](tanaka-yoshimasa.md) |
+| Tsutsui Sadatsugu | East | 2,850 | 74 | 70 | 72 | 74 | [View](tsutsui-sadatsugu.md) |
+| Terazawa Hirotaka | East | 2,400 | 76 | 72 | 78 | 82 | [View](terazawa-hirotaka.md) |
 
 ## Additional Expanded-Map Commanders
 
@@ -27,3 +31,4 @@ Additional commanders appear only in expanded-map scenarios.
 | Date Masamune | East | 14,100 | 105 | 86 | 76 | 80 | [View](date-masamune.md) |
 | Maeda Toshinaga | East | 15,100 | 102 | 70 | 82 | 84 | [View](maeda-toshinaga.md) |
 | Kato Kiyomasa | East | 10,000 | 107 | 92 | 78 | 78 | [View](kato-kiyomasa.md) |
+| Mogami Yoshiaki | East | 6,000 | 82 | 80 | 84 | 84 | [View](mogami-yoshiaki.md) |

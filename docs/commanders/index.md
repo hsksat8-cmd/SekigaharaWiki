@@ -22,12 +22,16 @@
 | 浅野幸長 | 東 | 6,000 | 99 | 70 | 70 | 72 | [表示](eastern/asano-yoshinaga.md) |
 | 池田輝政 | 東 | 4,500 | 98 | 68 | 72 | 74 | [表示](eastern/ikeda-terumasa.md) |
 | 山内一豊 | 東 | 2,400 | 97 | 62 | 68 | 70 | [表示](eastern/yamauchi-kazutoyo.md) |
+| 加藤嘉明 | 東 | 3,000 | 82 | 84 | 76 | 80 | [表示](eastern/kato-yoshiaki.md) |
+| 田中吉政 | 東 | 3,000 | 78 | 74 | 78 | 82 | [表示](eastern/tanaka-yoshimasa.md) |
+| 筒井定次 | 東 | 2,850 | 74 | 70 | 72 | 74 | [表示](eastern/tsutsui-sadatsugu.md) |
+| 寺沢広高 | 東 | 2,400 | 76 | 72 | 78 | 82 | [表示](eastern/terazawa-hirotaka.md) |
 | 石田三成 | 西 | 6,000 | 101 | 54 | 78 | 82 | [表示](western/ishida-mitsunari.md) |
 | 宇喜多秀家 | 西 | 17,000 | 104 | 82 | 82 | 78 | [表示](western/ukita-hideie.md) |
 | 小西行長 | 西 | 6,000 | 96 | 62 | 66 | 68 | [表示](western/konishi-yukinaga.md) |
 | 大谷吉継 | 西 | 600 | 108 | 70 | 92 | 96 | [表示](western/otani-yoshitsugu.md) |
-| 大谷吉勝 | 西 | 1,750 | 80 | 76 | 76 | 80 | [表示](western/otani-yoshikatsu.md) |
-| 木下頼継 | 西 | 1,250 | 78 | 70 | 76 | 78 | [表示](western/kinoshita-yoritsugu.md) |
+| 大谷吉勝 | 西 | 2,750 | 80 | 76 | 76 | 80 | [表示](western/otani-yoshikatsu.md) |
+| 木下頼継 | 西 | 2,250 | 78 | 70 | 76 | 78 | [表示](western/kinoshita-yoritsugu.md) |
 | 島津義弘 | 西 | 1,500 | 109 | 92 | 82 | 94 | [表示](western/shimazu-yoshihiro.md) |
 | 島左近 | 西 | 1,000 | 107 | 88 | 74 | 82 | [表示](western/shima-sakon.md) |
 | 毛利秀元 | 西 | 15,000 | 101 | 72 | 76 | 80 | [表示](western/mori-hidemoto.md) |
@@ -47,11 +51,13 @@
 | 伊達政宗 | 東 | 14,100 | 105 | 86 | 76 | 80 | [表示](eastern/date-masamune.md) |
 | 前田利長 | 東 | 15,100 | 102 | 70 | 82 | 84 | [表示](eastern/maeda-toshinaga.md) |
 | 加藤清正 | 東 | 10,000 | 107 | 92 | 78 | 78 | [表示](eastern/kato-kiyomasa.md) |
-| 上杉景勝 | 西 | 16,000 | 104 | 80 | 86 | 86 | [表示](western/uesugi-kagekatsu.md) |
+| 最上義光 | 東 | 6,000 | 82 | 80 | 84 | 84 | [表示](eastern/mogami-yoshiaki.md) |
+| 上杉景勝 | 西 | 15,600 | 104 | 80 | 86 | 86 | [表示](western/uesugi-kagekatsu.md) |
 | 佐竹義宣 | 西 | 11,300 | 98 | 66 | 76 | 80 | [表示](western/satake-yoshinobu.md) |
-| 立花宗茂 | 西 | 4,500 | 109 | 92 | 84 | 90 | [表示](western/tachibana-muneshige.md) |
+| 立花宗茂 | 西 | 5,500 | 109 | 92 | 84 | 90 | [表示](western/tachibana-muneshige.md) |
 | 鍋島直茂 | 西 | 10,200 | 102 | 74 | 82 | 84 | [表示](western/nabeshima-naoshige.md) |
 | 丹羽長重 | 西 | 3,700 | 101 | 74 | 85 | 83 | [表示](western/niwa-nagashige.md) |
+| 直江兼続 | 西 | 6,000 | 80 | 78 | 84 | 88 | [表示](western/naoe-kanetsugu.md) |
 
 ## ユーザー武将
 

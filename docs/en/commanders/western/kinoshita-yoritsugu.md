@@ -23,7 +23,7 @@
   <tbody>
     <tr><td>Army</td><td>Western Army</td></tr>
     <tr><td>Category</td><td>Core Sekigahara commander</td></tr>
-    <tr><td>Troops</td><td>1,250</td></tr>
+    <tr><td>Troops</td><td>2,250</td></tr>
     <tr><td>Starting morale</td><td>78</td></tr>
     <tr><td>Attack</td><td>70</td></tr>
     <tr><td>Defense</td><td>76</td></tr>
@@ -41,7 +41,7 @@
 
 ## In-Game Characteristics
 
-Leading 1,250 troops, Yoritsugu has high loyalty (94) and discipline (78). Defense and command confidence are both 76, making his force well suited to supporting adjacent units. Starting morale is 78 and hesitation is 22.
+Leading 2,250 troops, Yoritsugu has high loyalty (94) and discipline (78). Defense and command confidence are both 76, making his force well suited to supporting adjacent units. Starting morale is 78 and hesitation is 22.
 
 !!! note
     These are fixed values used outside the random-ability scenario. In-game statistics are not intended as a direct historical judgment of the individual.

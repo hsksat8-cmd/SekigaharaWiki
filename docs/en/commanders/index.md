@@ -22,12 +22,16 @@ Fixed-ability commander data, banners, portraits, biographies, and character des
 | Asano Yoshinaga | East | 6,000 | 99 | 70 | 70 | 72 | [View](eastern/asano-yoshinaga.md) |
 | Ikeda Terumasa | East | 4,500 | 98 | 68 | 72 | 74 | [View](eastern/ikeda-terumasa.md) |
 | Yamauchi Kazutoyo | East | 2,400 | 97 | 62 | 68 | 70 | [View](eastern/yamauchi-kazutoyo.md) |
+| Kato Yoshiaki | East | 3,000 | 82 | 84 | 76 | 80 | [View](eastern/kato-yoshiaki.md) |
+| Tanaka Yoshimasa | East | 3,000 | 78 | 74 | 78 | 82 | [View](eastern/tanaka-yoshimasa.md) |
+| Tsutsui Sadatsugu | East | 2,850 | 74 | 70 | 72 | 74 | [View](eastern/tsutsui-sadatsugu.md) |
+| Terazawa Hirotaka | East | 2,400 | 76 | 72 | 78 | 82 | [View](eastern/terazawa-hirotaka.md) |
 | Ishida Mitsunari | West | 6,000 | 101 | 54 | 78 | 82 | [View](western/ishida-mitsunari.md) |
 | Ukita Hideie | West | 17,000 | 104 | 82 | 82 | 78 | [View](western/ukita-hideie.md) |
 | Konishi Yukinaga | West | 6,000 | 96 | 62 | 66 | 68 | [View](western/konishi-yukinaga.md) |
 | Otani Yoshitsugu | West | 600 | 108 | 70 | 92 | 96 | [View](western/otani-yoshitsugu.md) |
-| Otani Yoshikatsu | West | 1,750 | 80 | 76 | 76 | 80 | [View](western/otani-yoshikatsu.md) |
-| Kinoshita Yoritsugu | West | 1,250 | 78 | 70 | 76 | 78 | [View](western/kinoshita-yoritsugu.md) |
+| Otani Yoshikatsu | West | 2,750 | 80 | 76 | 76 | 80 | [View](western/otani-yoshikatsu.md) |
+| Kinoshita Yoritsugu | West | 2,250 | 78 | 70 | 76 | 78 | [View](western/kinoshita-yoritsugu.md) |
 | Shimazu Yoshihiro | West | 1,500 | 109 | 92 | 82 | 94 | [View](western/shimazu-yoshihiro.md) |
 | Shima Sakon | West | 1,000 | 107 | 88 | 74 | 82 | [View](western/shima-sakon.md) |
 | Mori Hidemoto | West | 15,000 | 101 | 72 | 76 | 80 | [View](western/mori-hidemoto.md) |
@@ -47,11 +51,13 @@ Fixed-ability commander data, banners, portraits, biographies, and character des
 | Date Masamune | East | 14,100 | 105 | 86 | 76 | 80 | [View](eastern/date-masamune.md) |
 | Maeda Toshinaga | East | 15,100 | 102 | 70 | 82 | 84 | [View](eastern/maeda-toshinaga.md) |
 | Kato Kiyomasa | East | 10,000 | 107 | 92 | 78 | 78 | [View](eastern/kato-kiyomasa.md) |
-| Uesugi Kagekatsu | West | 16,000 | 104 | 80 | 86 | 86 | [View](western/uesugi-kagekatsu.md) |
+| Mogami Yoshiaki | East | 6,000 | 82 | 80 | 84 | 84 | [View](eastern/mogami-yoshiaki.md) |
+| Uesugi Kagekatsu | West | 15,600 | 104 | 80 | 86 | 86 | [View](western/uesugi-kagekatsu.md) |
 | Satake Yoshinobu | West | 11,300 | 98 | 66 | 76 | 80 | [View](western/satake-yoshinobu.md) |
-| Tachibana Muneshige | West | 4,500 | 109 | 92 | 84 | 90 | [View](western/tachibana-muneshige.md) |
+| Tachibana Muneshige | West | 5,500 | 109 | 92 | 84 | 90 | [View](western/tachibana-muneshige.md) |
 | Nabeshima Naoshige | West | 10,200 | 102 | 74 | 82 | 84 | [View](western/nabeshima-naoshige.md) |
 | Niwa Nagashige | West | 3,700 | 101 | 74 | 85 | 83 | [View](western/niwa-nagashige.md) |
+| Naoe Kanetsugu | West | 6,000 | 80 | 78 | 84 | 88 | [View](western/naoe-kanetsugu.md) |
 
 ## User Commanders
 

@@ -12,8 +12,8 @@ Additional commanders appear only in expanded-map scenarios.
 | Ukita Hideie | West | 17,000 | 104 | 82 | 82 | 78 | [View](ukita-hideie.md) |
 | Konishi Yukinaga | West | 6,000 | 96 | 62 | 66 | 68 | [View](konishi-yukinaga.md) |
 | Otani Yoshitsugu | West | 600 | 108 | 70 | 92 | 96 | [View](otani-yoshitsugu.md) |
-| Otani Yoshikatsu | West | 1,750 | 80 | 76 | 76 | 80 | [View](otani-yoshikatsu.md) |
-| Kinoshita Yoritsugu | West | 1,250 | 78 | 70 | 76 | 78 | [View](kinoshita-yoritsugu.md) |
+| Otani Yoshikatsu | West | 2,750 | 80 | 76 | 76 | 80 | [View](otani-yoshikatsu.md) |
+| Kinoshita Yoritsugu | West | 2,250 | 78 | 70 | 76 | 78 | [View](kinoshita-yoritsugu.md) |
 | Shimazu Yoshihiro | West | 1,500 | 109 | 92 | 82 | 94 | [View](shimazu-yoshihiro.md) |
 | Shima Sakon | West | 1,000 | 107 | 88 | 74 | 82 | [View](shima-sakon.md) |
 | Mori Hidemoto | West | 15,000 | 101 | 72 | 76 | 80 | [View](mori-hidemoto.md) |
@@ -30,8 +30,9 @@ Additional commanders appear only in expanded-map scenarios.
 
 | Commander | Army | Troops | Morale | Atk | Def | Discipline | Details |
 |---|---|---:|---:|---:|---:|---:|---|
-| Uesugi Kagekatsu | West | 16,000 | 104 | 80 | 86 | 86 | [View](uesugi-kagekatsu.md) |
+| Uesugi Kagekatsu | West | 15,600 | 104 | 80 | 86 | 86 | [View](uesugi-kagekatsu.md) |
 | Satake Yoshinobu | West | 11,300 | 98 | 66 | 76 | 80 | [View](satake-yoshinobu.md) |
-| Tachibana Muneshige | West | 4,500 | 109 | 92 | 84 | 90 | [View](tachibana-muneshige.md) |
+| Tachibana Muneshige | West | 5,500 | 109 | 92 | 84 | 90 | [View](tachibana-muneshige.md) |
 | Nabeshima Naoshige | West | 10,200 | 102 | 74 | 82 | 84 | [View](nabeshima-naoshige.md) |
 | Niwa Nagashige | West | 3,700 | 101 | 74 | 85 | 83 | [View](niwa-nagashige.md) |
+| Naoe Kanetsugu | West | 6,000 | 80 | 78 | 84 | 88 | [View](naoe-kanetsugu.md) |

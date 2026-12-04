@@ -23,7 +23,7 @@
   <tbody>
     <tr><td>Army</td><td>Western Army</td></tr>
     <tr><td>Category</td><td>Core Sekigahara commander</td></tr>
-    <tr><td>Troops</td><td>1,750</td></tr>
+    <tr><td>Troops</td><td>2,750</td></tr>
     <tr><td>Starting morale</td><td>80</td></tr>
     <tr><td>Attack</td><td>76</td></tr>
     <tr><td>Defense</td><td>76</td></tr>
@@ -41,7 +41,7 @@
 
 ## In-Game Characteristics
 
-Leading 1,750 troops, Yoshikatsu stands out for his loyalty (94) and discipline (80). With attack and defense both at 76, his force is suited to holding formation on the front line. Starting morale is 80 and hesitation is 18.
+Leading 2,750 troops, Yoshikatsu stands out for his loyalty (94) and discipline (80). With attack and defense both at 76, his force is suited to holding formation on the front line. Starting morale is 80 and hesitation is 18.
 
 !!! note
     These are fixed values used outside the random-ability scenario. In-game statistics are not intended as a direct historical judgment of the individual.
