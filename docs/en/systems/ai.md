@@ -33,10 +33,14 @@ A tactical stance does not directly modify attack power, defense, or accuracy. I
 See the [Unit Tactics Experiment](unit-tactics-experiment.md) for the comparison results.
 See [Experiments](../experiments/index.md) for all experiment results collected in one section.
 
-## Flank and Rear Engagement (Version 3.0.0)
+## Flank and Rear Engagement (Version 3.1.0)
 
-When the combined remaining troop count of enemy units engaging from the relevant flank or rear direction is at least 10% of the unit’s current troop count **or at least 1,000 troops**, Charge, Aggressive, and Normal are restricted. The defaults remain Defensive for flank engagement and Retreat for rear engagement. The rear sector is 120–240° and rear engagement reduces morale by 5.3 points per turn. Western Army units whose commander-in-chief or commander dot is inside the Mt. Sasao fenced area on the standard map are exempt from flank and rear engagement detection. See [Flank and Rear Engagement](flank-rear-engagement.md).
+Regardless of unit facing, the angular span of enemy contact as viewed from the commander-in-chief or commander dot determines classification: at least 150° but less than 180° is flank engagement; at least 180° is rear engagement. Spans below 150° are excluded. Rear engagement requires contact equivalent to a pincer attack. Flank engagement reduces morale by 4 points per turn and rear engagement by 5.3. Charge, Aggressive, and Normal are restricted when the engagement conditions are met. See [Flank and Rear Engagement](flank-rear-engagement.md).
 
 The timing of [Tokugawa Ieyasu's advance and Kobayakawa Hideaki's defection](../scenarios/historical.md) has also been adjusted to follow the historical sequence more closely.
 
 In Version 3.0.0, the initial tactical stance of the Ukita and Konishi units is Retreat in default scenarios on the standard map.
+
+## Automatic Retreat (Version 3.1.0)
+
+Retreat tactics are automatically applied when the target unit has at least twice as many troops as the unit itself. Tactics explicitly assigned by the user during battle are exempt from this automatic adjustment. Tactics saved in sub-scenarios are initial settings and remain subject to it.

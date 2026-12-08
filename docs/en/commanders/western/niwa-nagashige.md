@@ -18,7 +18,7 @@
   <tbody>
     <tr><td>Army</td><td>Western Army</td></tr>
     <tr><td>Category</td><td>Additional commander on the expanded map</td></tr>
-    <tr><td>Troops</td><td>3,700</td></tr>
+    <tr><td>Troops</td><td>3,250</td></tr>
     <tr><td>Starting morale</td><td>101</td></tr>
     <tr><td>Attack</td><td>74</td></tr>
     <tr><td>Defense</td><td>85</td></tr>

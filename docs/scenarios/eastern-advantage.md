@@ -1,4 +1,4 @@
-# 東軍有利
+# 史実寄り東軍有利
 
 [English version](../en/scenarios/eastern-advantage.md)
 

@@ -12,9 +12,9 @@ Deployments, concentration of force, encirclement, defeat in detail, and central
 
 </div>
 
-## Latest: Version 3.0.0
+## Latest: Version 3.1.0
 
-This release adds six commanders, defensive fences on Mt. Sasao, revised flank/rear engagement rules and initial tactics, high-score rankings, and balance changes for fictional scenarios. See the [Version 3.0.0 release notes](updates/v3.0.0.md).
+Added Oda Hidenobu and Masuda Nagamori, revised flank/rear engagement and automatic Retreat, and introduced individual fence durability. See [Version 3.1.0 release notes](updates/v3.1.0.md).
 
 ## Main Features
 

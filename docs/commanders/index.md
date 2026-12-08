@@ -51,13 +51,15 @@
 | 伊達政宗 | 東 | 14,100 | 105 | 86 | 76 | 80 | [表示](eastern/date-masamune.md) |
 | 前田利長 | 東 | 15,100 | 102 | 70 | 82 | 84 | [表示](eastern/maeda-toshinaga.md) |
 | 加藤清正 | 東 | 10,000 | 107 | 92 | 78 | 78 | [表示](eastern/kato-kiyomasa.md) |
-| 最上義光 | 東 | 6,000 | 82 | 80 | 84 | 84 | [表示](eastern/mogami-yoshiaki.md) |
+| 最上義光 | 東 | 7,000 | 82 | 80 | 84 | 84 | [表示](eastern/mogami-yoshiaki.md) |
 | 上杉景勝 | 西 | 15,600 | 104 | 80 | 86 | 86 | [表示](western/uesugi-kagekatsu.md) |
 | 佐竹義宣 | 西 | 11,300 | 98 | 66 | 76 | 80 | [表示](western/satake-yoshinobu.md) |
-| 立花宗茂 | 西 | 5,500 | 109 | 92 | 84 | 90 | [表示](western/tachibana-muneshige.md) |
+| 立花宗茂 | 西 | 4,500 | 109 | 92 | 84 | 90 | [表示](western/tachibana-muneshige.md) |
 | 鍋島直茂 | 西 | 10,200 | 102 | 74 | 82 | 84 | [表示](western/nabeshima-naoshige.md) |
-| 丹羽長重 | 西 | 3,700 | 101 | 74 | 85 | 83 | [表示](western/niwa-nagashige.md) |
+| 丹羽長重 | 西 | 3,250 | 101 | 74 | 85 | 83 | [表示](western/niwa-nagashige.md) |
 | 直江兼続 | 西 | 6,000 | 80 | 78 | 84 | 88 | [表示](western/naoe-kanetsugu.md) |
+| 織田秀信 | 西 | 4,000 | 101 | 68 | 74 | 78 | [表示](western/oda-hidenobu.md) |
+| 増田長盛 | 西 | 4,000 | 99 | 64 | 76 | 82 | [表示](western/masuda-nagamori.md) |
 
 ## ユーザー武将
 

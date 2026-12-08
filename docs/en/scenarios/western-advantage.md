@@ -1,4 +1,4 @@
-# Western Advantage
+# Historical — Western Advantage
 
 [日本語版](../../scenarios/western-advantage.md)
 

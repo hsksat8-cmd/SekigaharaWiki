@@ -2,14 +2,14 @@
 
 [日本語版](../../scenarios/fictional-grand-battle.md)
 
-This fictional grand battle uses a battlefield four times larger and adds 10 additional daimyo units to all units from the Sekigahara battlefield.
+This fictional grand battle uses a battlefield four times larger and adds 12 additional commander units to all units from the Sekigahara battlefield.
 
 - Commander attributes and base troop counts are fixed; the table below lists the documented commander reference values. No random attribute modifiers are applied.
 - Starting-position slots are randomly exchanged within designated groups on the same side.
 - Kobayakawa Hideaki and his four accompanying units remain on the sidelines for the first 400 turns. Over the following 200 turns, they join with a cumulative 50% probability. They are more likely to join the army that has suffered fewer losses at that point.
 - Unlike **Random Fictional Grand Battle with Troop Counts**, troop counts are not randomized.
 - Starting with Version 2.7.0, **four medium-sized units** are randomly converted into [All-Cavalry Units](../systems/all-cavalry-units.md).
-- The commander reference values in the table sum to 125,350 Eastern and 135,100 Western troops (260,450 combined). These are roster sums, not independently verified V3.0.0 scenario totals. The exact scenario-specific balancing adjustments have not been provided. Units selected as All-Cavalry receive a 15% troop reduction.
+- The commander reference values in the table sum to 126,350 Eastern and 141,650 Western troops (268,000 combined). These are roster sums, not independently verified V3.1.0 scenario totals. The exact scenario-specific balancing adjustments have not been provided. Units selected as All-Cavalry receive a 15% troop reduction.
 
 The table uses the documented starting-morale values from the commander roster and the supplied reference settings. Actual scenario starting values may differ. Abbreviations in the table are Agg = Aggressiveness and Hes = Hesitation.
 
@@ -37,7 +37,7 @@ In V3.0.0, the wider rear engagement sector and increased morale penalty make la
 | Date Masamune | 14,100 | 105 | 86 | 76 | 88 | 76 | 14 | 80 | 84 |
 | Maeda Toshinaga | 15,100 | 102 | 70 | 82 | 54 | 84 | 34 | 84 | 82 |
 | Kato Kiyomasa | 10,000 | 107 | 92 | 78 | 92 | 88 | 8 | 78 | 80 |
-| Mogami Yoshiaki | 6,000 | 82 | 80 | 84 | 76 | 84 | 18 | 84 | 86 |
+| Mogami Yoshiaki | 7,000 | 82 | 80 | 84 | 76 | 84 | 18 | 84 | 86 |
 
 ## Western Army
 
@@ -62,10 +62,12 @@ In V3.0.0, the wider rear engagement sector and increased morale penalty make la
 | Chosokabe Morichika | 6,600 | 97 | 68 | 68 | 54 | 74 | 40 | 72 | 64 |
 | Uesugi Kagekatsu | 15,600 | 104 | 80 | 86 | 68 | 88 | 22 | 86 | 84 |
 | Satake Yoshinobu | 11,300 | 98 | 66 | 76 | 42 | 72 | 48 | 80 | 68 |
-| Tachibana Muneshige | 5,500 | 109 | 92 | 84 | 82 | 92 | 8 | 90 | 88 |
+| Tachibana Muneshige | 4,500 | 109 | 92 | 84 | 82 | 92 | 8 | 90 | 88 |
 | Nabeshima Naoshige | 10,200 | 102 | 74 | 82 | 58 | 78 | 30 | 84 | 84 |
-| Niwa Nagashige | 3,700 | 101 | 74 | 85 | 60 | 84 | 28 | 83 | 84 |
+| Niwa Nagashige | 3,250 | 101 | 74 | 85 | 60 | 84 | 28 | 83 | 84 |
 | Naoe Kanetsugu | 6,000 | 80 | 78 | 84 | 70 | 94 | 18 | 88 | 90 |
+| Oda Hidenobu | 4,000 | 101 | 68 | 74 | 64 | 88 | 24 | 78 | 74 |
+| Masuda Nagamori | 4,000 | 99 | 64 | 76 | 50 | 78 | 34 | 82 | 80 |
 
 ## Related Pages
 

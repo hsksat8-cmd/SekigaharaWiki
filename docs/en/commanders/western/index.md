@@ -32,7 +32,9 @@ Additional commanders appear only in expanded-map scenarios.
 |---|---|---:|---:|---:|---:|---:|---|
 | Uesugi Kagekatsu | West | 15,600 | 104 | 80 | 86 | 86 | [View](uesugi-kagekatsu.md) |
 | Satake Yoshinobu | West | 11,300 | 98 | 66 | 76 | 80 | [View](satake-yoshinobu.md) |
-| Tachibana Muneshige | West | 5,500 | 109 | 92 | 84 | 90 | [View](tachibana-muneshige.md) |
+| Tachibana Muneshige | West | 4,500 | 109 | 92 | 84 | 90 | [View](tachibana-muneshige.md) |
 | Nabeshima Naoshige | West | 10,200 | 102 | 74 | 82 | 84 | [View](nabeshima-naoshige.md) |
-| Niwa Nagashige | West | 3,700 | 101 | 74 | 85 | 83 | [View](niwa-nagashige.md) |
+| Niwa Nagashige | West | 3,250 | 101 | 74 | 85 | 83 | [View](niwa-nagashige.md) |
 | Naoe Kanetsugu | West | 6,000 | 80 | 78 | 84 | 88 | [View](naoe-kanetsugu.md) |
+| Oda Hidenobu | West | 4,000 | 101 | 68 | 74 | 78 | [View](oda-hidenobu.md) |
+| Masuda Nagamori | West | 4,000 | 99 | 64 | 76 | 82 | [View](masuda-nagamori.md) |

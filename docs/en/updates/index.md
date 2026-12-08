@@ -2,6 +2,12 @@
 
 The English version information is translated from the Japanese version information.
 
+## Version 3.1.0
+- Automatic Retreat against targets at least twice as large; revised flank/rear detection and flank morale loss.
+- Individual fence durability and contact detection near fences.
+- Added two Western commanders and adjusted fictional scenario troop counts; renamed two scenarios and refined unit behavior.
+- [Details](v3.1.0.md)
+
 ## Version 3.0.0
 - Added six commanders and adjusted four existing commanders’ troop counts
 - Added defensive fences on Mt. Sasao and revised flank/rear engagement thresholds and morale penalties

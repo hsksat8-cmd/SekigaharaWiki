@@ -20,4 +20,4 @@ Starting with Version 2.7.0, unit composition can be set to **Normal** or **All-
 
 Version 2.8.0 adds [flank/rear tactical restrictions](flank-rear-engagement.md) and [morale penalties](morale.md), as well as [fatigue-related HP loss](damage.md) for individual soldier dots.
 
-In V3.0.0 the rear engagement sector is 120–240° and rear engagement reduces morale by 5.3 points per turn, significantly reducing combat effectiveness. See [Flank and Rear Engagement](flank-rear-engagement.md). Defensive fences on Mt. Sasao exempt qualifying Western Army units from flank/rear engagement detection.
+Regardless of unit facing, the angular span of enemy contact as viewed from the commander-in-chief or commander dot determines classification: at least 150° but less than 180° is flank engagement; at least 180° is rear engagement. Spans below 150° are excluded. Rear engagement requires contact equivalent to a pincer attack. Flank engagement reduces morale by 4 points per turn and rear engagement by 5.3. See [Flank and Rear Engagement](flank-rear-engagement.md).

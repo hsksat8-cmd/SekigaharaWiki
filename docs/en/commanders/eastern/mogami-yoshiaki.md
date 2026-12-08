@@ -23,7 +23,7 @@
   <tbody>
     <tr><td>Army</td><td>Eastern Army</td></tr>
     <tr><td>Category</td><td>Additional commander for the fictional expanded map</td></tr>
-    <tr><td>Troops</td><td>6,000</td></tr>
+    <tr><td>Troops</td><td>7,000</td></tr>
     <tr><td>Starting morale</td><td>82</td></tr>
     <tr><td>Attack</td><td>80</td></tr>
     <tr><td>Defense</td><td>84</td></tr>
@@ -41,7 +41,7 @@
 
 ## In-Game Characteristics
 
-Leading 6,000 troops, the unit starts with morale 82 and hesitation 18. Defense (84), discipline (84), and command confidence (86) support holding formation and counterattacking when opportunities arise.
+Leading 7,000 troops, the unit starts with morale 82 and hesitation 18. Defense (84), discipline (84), and command confidence (86) support holding formation and counterattacking when opportunities arise.
 
 !!! note
     These are fixed values used outside the random-ability scenario. In-game statistics are not intended as a direct historical judgment of the individual.

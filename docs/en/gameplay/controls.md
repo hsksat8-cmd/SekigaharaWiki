@@ -152,3 +152,7 @@ Starting with Version 2.7.0, the **title, menu, log panel, and status panel** ca
 | Left click while choosing a target or placement | Confirm the selected map position |
 
 Left- or right-clicking the map clears the currently displayed unit callout.
+
+## Automatic Tactical Adjustment (Version 3.1.0)
+
+Retreat tactics are automatically applied when the target unit has at least twice as many troops as the unit itself. Tactics explicitly assigned by the user during battle are exempt from this automatic adjustment. Tactics saved in sub-scenarios are initial settings and remain subject to it.

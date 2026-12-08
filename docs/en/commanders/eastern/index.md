@@ -31,4 +31,4 @@ Additional commanders appear only in expanded-map scenarios.
 | Date Masamune | East | 14,100 | 105 | 86 | 76 | 80 | [View](date-masamune.md) |
 | Maeda Toshinaga | East | 15,100 | 102 | 70 | 82 | 84 | [View](maeda-toshinaga.md) |
 | Kato Kiyomasa | East | 10,000 | 107 | 92 | 78 | 78 | [View](kato-kiyomasa.md) |
-| Mogami Yoshiaki | East | 6,000 | 82 | 80 | 84 | 84 | [View](mogami-yoshiaki.md) |
+| Mogami Yoshiaki | East | 7,000 | 82 | 80 | 84 | 84 | [View](mogami-yoshiaki.md) |

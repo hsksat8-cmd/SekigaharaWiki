@@ -1,4 +1,4 @@
-# Eastern Advantage
+# Historical — Eastern Advantage
 
 [日本語版](../../scenarios/eastern-advantage.md)
 

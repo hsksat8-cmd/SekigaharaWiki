@@ -34,3 +34,5 @@ This allows customized conditions to be archived or moved together.
 - The entire troop count of a user commander consumes that army's +15,000 allowance.
 - Increases to existing units use the same allowance. Reducing a unit does not restore the amount available for later increases.
 - Values above the limits are adjusted automatically, with separate messages for the 20,000-per-unit limit and the +15,000-per-army limit.
+
+Retreat tactics are automatically applied when the target unit has at least twice as many troops as the unit itself. Tactics explicitly assigned by the user during battle are exempt from this automatic adjustment. Tactics saved in sub-scenarios are initial settings and remain subject to it.

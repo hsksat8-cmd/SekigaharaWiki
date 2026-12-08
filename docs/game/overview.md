@@ -62,6 +62,6 @@ Ctrl＋左クリックの拡大モードでは、兵士のアニメーション�
 - [サブシナリオ](../gameplay/subscenarios.md)
 - [戦績とランキング](../gameplay/results-and-rankings.md)
 
-## Version 3.0.0
+## Version 3.1.0
 
-基本マップの笹尾山に柵を設置し、武将6人を追加しました。ユーザー武将を除き、基本マップ32武将、架空拡張マップ追加10武将です。[武将一覧](../commanders/index.md)と[Version 3.0.0](../updates/v3.0.0.md)を参照してください。
+基本マップの笹尾山の柵には個別の耐久値があります。ユーザー武将を除き、基本マップ32武将、架空拡張マップ追加12武将です。[武将一覧](../commanders/index.md)と[Version 3.1.0](../updates/v3.1.0.md)を参照してください。

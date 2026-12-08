@@ -10,13 +10,15 @@ On the V3.0.0 standard map, defensive fences have been added to Mt. Sasao. Weste
 
 In V3.0.0, the wider rear engagement sector and increased morale penalty make large units more vulnerable in chaotic fictional battles. Eastern Army troop numbers have been increased compared with previous versions to maintain balance.
 
+V3.1.0 adds Oda Hidenobu and Masuda Nagamori to the Western Army in fictional scenarios and adjusts reference troop counts. See [Fictional Grand Battle](fictional-grand-battle.md) for the current roster.
+
 ## Basic and Army Advantage
 
 | Scenario | Summary |
 |---|---|
 | [Historical](historical.md) | Standard Sekigahara deployment. The Eastern Army starts at +3 morale, and Kobayakawa may defect depending on the battle situation. |
-| [Western Advantage](western-advantage.md) | Western Army starts at +7 morale. Kobayakawa is less likely to defect, while Mori and Shimazu are more likely to move. |
-| [Eastern Advantage](eastern-advantage.md) | Eastern Army +5, Western Army -5. Kobayakawa and the chain defections are more likely, helping the Eastern Army seize the initiative early. |
+| [Historical — Western Advantage](western-advantage.md) | Western Army starts at +7 morale. Kobayakawa is less likely to defect, while Mori and Shimazu are more likely to move. |
+| [Historical — Eastern Advantage](eastern-advantage.md) | Eastern Army +5, Western Army -5. Kobayakawa and the chain defections are more likely, helping the Eastern Army seize the initiative early. |
 
 ## Kobayakawa, Mori, and Shimazu Behavior
 
@@ -49,3 +51,5 @@ In V3.0.0, the wider rear engagement sector and increased morale penalty make la
 |---|---|
 | [Formation Experiment 1](formation-experiment-1.md) | One-on-one formation comparison using User Commander 1 and User Commander 2. |
 | [Formation Experiment 2](formation-experiment-2.md) | Swaps the two armies' starting positions from Formation Experiment 1 for comparison. |
+
+In V3.1.0 each defensive fence on Mt. Sasao has its own durability value and disappears individually when that value reaches zero. Eastern Army dots outside a fence and within 1.35 units of it are included in flank and rear engagement detection for their respective units.

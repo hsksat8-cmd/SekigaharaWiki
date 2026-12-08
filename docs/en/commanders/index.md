@@ -51,13 +51,15 @@ Fixed-ability commander data, banners, portraits, biographies, and character des
 | Date Masamune | East | 14,100 | 105 | 86 | 76 | 80 | [View](eastern/date-masamune.md) |
 | Maeda Toshinaga | East | 15,100 | 102 | 70 | 82 | 84 | [View](eastern/maeda-toshinaga.md) |
 | Kato Kiyomasa | East | 10,000 | 107 | 92 | 78 | 78 | [View](eastern/kato-kiyomasa.md) |
-| Mogami Yoshiaki | East | 6,000 | 82 | 80 | 84 | 84 | [View](eastern/mogami-yoshiaki.md) |
+| Mogami Yoshiaki | East | 7,000 | 82 | 80 | 84 | 84 | [View](eastern/mogami-yoshiaki.md) |
 | Uesugi Kagekatsu | West | 15,600 | 104 | 80 | 86 | 86 | [View](western/uesugi-kagekatsu.md) |
 | Satake Yoshinobu | West | 11,300 | 98 | 66 | 76 | 80 | [View](western/satake-yoshinobu.md) |
-| Tachibana Muneshige | West | 5,500 | 109 | 92 | 84 | 90 | [View](western/tachibana-muneshige.md) |
+| Tachibana Muneshige | West | 4,500 | 109 | 92 | 84 | 90 | [View](western/tachibana-muneshige.md) |
 | Nabeshima Naoshige | West | 10,200 | 102 | 74 | 82 | 84 | [View](western/nabeshima-naoshige.md) |
-| Niwa Nagashige | West | 3,700 | 101 | 74 | 85 | 83 | [View](western/niwa-nagashige.md) |
+| Niwa Nagashige | West | 3,250 | 101 | 74 | 85 | 83 | [View](western/niwa-nagashige.md) |
 | Naoe Kanetsugu | West | 6,000 | 80 | 78 | 84 | 88 | [View](western/naoe-kanetsugu.md) |
+| Oda Hidenobu | West | 4,000 | 101 | 68 | 74 | 78 | [View](western/oda-hidenobu.md) |
+| Masuda Nagamori | West | 4,000 | 99 | 64 | 76 | 82 | [View](western/masuda-nagamori.md) |
 
 ## User Commanders
 

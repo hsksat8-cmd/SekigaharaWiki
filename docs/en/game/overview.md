@@ -59,6 +59,6 @@ Ctrl + left click activates a zoom mode with animated soldiers. Ctrl + mouse whe
 - [Sub-Scenarios](../gameplay/subscenarios.md)
 - [Results and Rankings](../gameplay/results-and-rankings.md)
 
-## Version 3.0.0
+## Version 3.1.0
 
-The standard map now includes defensive fences on Mt. Sasao. Six commanders have been added, bringing the roster to 32 standard-map commanders and 10 additional expanded-map commanders (excluding user commanders). See [Commander List](../commanders/index.md) and [Version 3.0.0](../updates/v3.0.0.md).
+The standard map includes defensive fences on Mt. Sasao with individual durability. The roster now includes 32 standard-map commanders and 12 additional expanded-map commanders (excluding user commanders). See [Commander List](../commanders/index.md) and [Version 3.1.0](../updates/v3.1.0.md).

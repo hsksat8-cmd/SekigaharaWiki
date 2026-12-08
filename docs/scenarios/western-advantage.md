@@ -1,4 +1,4 @@
-# 西軍有利
+# 史実寄り西軍有利
 
 [English version](../en/scenarios/western-advantage.md)
 

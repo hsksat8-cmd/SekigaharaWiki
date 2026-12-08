@@ -69,8 +69,8 @@ nav:
       - 一覧: scenarios/index.md
       - 基本・勢力差:
           - 史実寄り: scenarios/historical.md
-          - 西軍有利: scenarios/western-advantage.md
-          - 東軍有利: scenarios/eastern-advantage.md
+          - 史実寄り西軍有利: scenarios/western-advantage.md
+          - 史実寄り東軍有利: scenarios/eastern-advantage.md
       - 小早川・毛利・島津:
           - 小早川静観: scenarios/kobayakawa-neutral.md
           - 小早川・毛利静観: scenarios/kobayakawa-mori-observe.md
@@ -144,9 +144,12 @@ nav:
           - 鍋島直茂: commanders/western/nabeshima-naoshige.md
           - 丹羽長重: commanders/western/niwa-nagashige.md
           - 直江兼続: commanders/western/naoe-kanetsugu.md
+          - 織田秀信: commanders/western/oda-hidenobu.md
+          - 増田長盛: commanders/western/masuda-nagamori.md
           - 長宗我部盛親: commanders/western/chosokabe-morichika.md
   - 更新履歴:
       - 一覧: updates/index.md
+      - Version 3.1.0: updates/v3.1.0.md
       - Version 3.0.0: updates/v3.0.0.md
       - Version 2.8.2: updates/v2.8.2.md
       - Version 2.8.1: updates/v2.8.1.md
@@ -227,8 +230,8 @@ nav:
           - List: en/scenarios/index.md
           - Basic and Army Advantage:
               - Historical: en/scenarios/historical.md
-              - Western Advantage: en/scenarios/western-advantage.md
-              - Eastern Advantage: en/scenarios/eastern-advantage.md
+              - Historical — Western Advantage: en/scenarios/western-advantage.md
+              - Historical — Eastern Advantage: en/scenarios/eastern-advantage.md
           - Kobayakawa, Mori, and Shimazu:
               - Kobayakawa Observes: en/scenarios/kobayakawa-neutral.md
               - Kobayakawa and Mori Observe: en/scenarios/kobayakawa-mori-observe.md
@@ -292,6 +295,8 @@ nav:
               - Nabeshima Naoshige: en/commanders/western/nabeshima-naoshige.md
               - Niwa Nagashige: en/commanders/western/niwa-nagashige.md
               - Naoe Kanetsugu: en/commanders/western/naoe-kanetsugu.md
+              - Oda Hidenobu: en/commanders/western/oda-hidenobu.md
+              - Masuda Nagamori: en/commanders/western/masuda-nagamori.md
               - Ogawa Suketada: en/commanders/western/ogawa-suketada.md
               - Otani Yoshitsugu: en/commanders/western/otani-yoshitsugu.md
               - Satake Yoshinobu: en/commanders/western/satake-yoshinobu.md
@@ -304,6 +309,7 @@ nav:
               - Wakizaka Yasuharu: en/commanders/western/wakizaka-yasuharu.md
       - Updates:
           - History: en/updates/index.md
+          - Version 3.1.0: en/updates/v3.1.0.md
           - Version 3.0.0: en/updates/v3.0.0.md
           - Version 2.8.2: en/updates/v2.8.2.md
           - Version 2.8.1: en/updates/v2.8.1.md
