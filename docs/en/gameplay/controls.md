@@ -58,6 +58,10 @@ Renames or removes the selected saved subscenario.
 
 Select an existing commander to control, or create a user commander. Up to three commanders may participate. User commanders can have custom troop strength, abilities, placement, target, formation, formation-hold turns, unit composition, and an initial tactical stance.
 
+### Arrival of Additional Commanders (Version 3.1.1)
+
+Starting with V3.1.1, additional commanders arrive in sequence along the eastern and western roads. The arrival direction of historical commanders is determined by the location of their domains; players can select the arrival direction for user commanders. Commanders added during battle arrive in sequence, no earlier than 30 turns after being added.
+
 ### Unit Composition
 
 Starting with Version 2.7.0, each unit can use either the **Normal** or **All-Cavalry** composition.
@@ -99,7 +103,7 @@ Shows or hides automatic battle captions. It does not affect battle results or l
 
 ### Battle Results
 
-Opens current battle rankings, army scores, and high-score rankings. Starting with V3.0.0, high-score ranking data for both armies and individual commanders can be imported and exported. See [Results and Rankings](results-and-rankings.md).
+Opens current battle rankings, army scores, and high-score rankings. Starting with V3.0.0, high-score ranking data for both armies and individual commanders can be imported and exported. Starting with V3.1.1, the developer’s records are retrieved from the official Wiki and displayed as **official benchmark records** in the overall score rankings for both armies and the commanders’ highest-score rankings. They provide a reference for comparing your own results. See [Results and Rankings](results-and-rankings.md).
 
 ### Automatic Overview button
 

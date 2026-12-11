@@ -34,7 +34,8 @@ The best strategy changes with the battlefield and deployment.
 | Sub-scenarios | Save commander placement, initial objectives, and waiting times |
 | Data transfer | Import and export groups of sub-scenarios and high-score ranking data |
 | Observation support | Real-time subtitles and commander-detail switching |
-| Results | Commander records, high-score rankings, and army scores |
+| Reinforcements | Sequential arrivals via eastern and western roads |
+| Results | Commander records, high-score rankings, army scores, and official benchmark records |
 | Display controls | Zoom mode and 1× to 50× map magnification |
 
 ## Battle Presentation
@@ -62,3 +63,11 @@ Ctrl + left click activates a zoom mode with animated soldiers. Ctrl + mouse whe
 ## Version 3.1.0
 
 The standard map includes defensive fences on Mt. Sasao with individual durability. The roster now includes 32 standard-map commanders and 12 additional expanded-map commanders (excluding user commanders). See [Commander List](../commanders/index.md) and [Version 3.1.0](../updates/v3.1.0.md).
+
+## Version 3.1.1
+
+Starting with V3.1.1, additional commanders arrive in sequence along the eastern and western roads. The arrival direction of historical commanders is determined by the location of their domains; players can select the arrival direction for user commanders. Commanders added during battle arrive in sequence, no earlier than 30 turns after being added.
+
+Starting with V3.1.1, the developer’s records are retrieved from the official Wiki and displayed as **official benchmark records** in the overall score rankings for both armies and the commanders’ highest-score rankings. They provide a reference for comparing your own results.
+
+[Version 3.1.1](../updates/v3.1.1.md) · [Results and Rankings](../gameplay/results-and-rankings.md)

@@ -12,6 +12,8 @@ In V3.0.0, the wider rear engagement sector and increased morale penalty make la
 
 V3.1.0 adds Oda Hidenobu and Masuda Nagamori to the Western Army in fictional scenarios and adjusts reference troop counts. See [Fictional Grand Battle](fictional-grand-battle.md) for the current roster.
 
+Starting with V3.1.1, additional commanders arrive in sequence along the eastern and western roads. The arrival direction of historical commanders is determined by the location of their domains; players can select the arrival direction for user commanders. Commanders added during battle arrive in sequence, no earlier than 30 turns after being added.
+
 ## Basic and Army Advantage
 
 | Scenario | Summary |

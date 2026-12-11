@@ -12,9 +12,9 @@ Deployments, concentration of force, encirclement, defeat in detail, and central
 
 </div>
 
-## Latest: Version 3.1.0
+## Latest: Version 3.1.1
 
-Added Oda Hidenobu and Masuda Nagamori, revised flank/rear engagement and automatic Retreat, and introduced individual fence durability. See [Version 3.1.0 release notes](updates/v3.1.0.md).
+Additional commanders now arrive in sequence via eastern and western roads, and official benchmark records are available in the rankings. See [Version 3.1.1 release notes](updates/v3.1.1.md).
 
 ## Main Features
 

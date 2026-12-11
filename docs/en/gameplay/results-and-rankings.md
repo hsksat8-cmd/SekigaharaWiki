@@ -46,6 +46,12 @@ The five highest past scores are also displayed.
 
 These features make it possible to compare not only victory and defeat, but also repeated attempts under the same conditions and the results of different deployments or orders.
 
+## Official Benchmark Records (Version 3.1.1)
+
+Starting with V3.1.1, the developer’s records are retrieved from the official Wiki and displayed as **official benchmark records** in the overall score rankings for both armies and the commanders’ highest-score rankings. They provide a reference for comparing your own results.
+
+[Official benchmark data (JSON)](https://hsksat8-cmd.github.io/SekigaharaWiki/rankings/creator-ranking.json)
+
 ## Importing and Exporting Ranking Data
 
 Version 3.0.0 supports importing and exporting high-score ranking data for both armies and individual commanders. This is separate from importing and exporting sub-scenarios. The release notes do not specify the file format or how imported records are merged.

@@ -2,6 +2,12 @@
 
 The English version information is translated from the Japanese version information.
 
+## Version 3.1.1
+- Additional commanders arrive sequentially via eastern and western roads; user commanders can select their arrival direction.
+- Commanders added during battle arrive no earlier than 30 turns after addition.
+- Official benchmark records from the Wiki are displayed in army and commander high-score rankings.
+- [Details](v3.1.1.md)
+
 ## Version 3.1.0
 - Automatic Retreat against targets at least twice as large; revised flank/rear detection and flank morale loss.
 - Individual fence durability and contact detection near fences.
