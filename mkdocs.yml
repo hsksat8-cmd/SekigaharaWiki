@@ -48,6 +48,7 @@ nav:
       - 包囲と中央突破: systems/encirclement.md
       - 側面・背面接敵: systems/flank-rear-engagement.md
       - 部隊規模と各個撃破: systems/unit-size.md
+      - 部隊戦術: systems/unit-tactics.md
       - 部隊AI: systems/ai.md
   - 陣形:
       - 概要: formations/index.md
@@ -210,6 +211,7 @@ nav:
           - Encirclement and Breakthrough: en/systems/encirclement.md
           - Flank and Rear Engagement: en/systems/flank-rear-engagement.md
           - Unit Size: en/systems/unit-size.md
+          - Unit Tactics: en/systems/unit-tactics.md
           - Unit AI: en/systems/ai.md
       - Formations:
           - Overview: en/formations/index.md
@@ -375,6 +377,7 @@ extra_javascript:
 
 hooks:
   - wiki_commander_updates.py
+  - wiki_unit_tactics_links.py
 
 extra:
   social:
