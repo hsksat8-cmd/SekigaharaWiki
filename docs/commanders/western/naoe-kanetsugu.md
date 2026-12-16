@@ -22,7 +22,7 @@
   </thead>
   <tbody>
     <tr><td>軍</td><td>西軍</td></tr>
-    <tr><td>区分</td><td>架空拡張マップ追加武将</td></tr>
+    <tr><td>区分</td><td>架空大戦系追加武将</td></tr>
     <tr><td>兵数</td><td>6,000</td></tr>
     <tr><td>開始士気</td><td>80</td></tr>
     <tr><td>攻撃</td><td>78</td></tr>

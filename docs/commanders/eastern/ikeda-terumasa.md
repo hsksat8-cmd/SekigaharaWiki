@@ -17,7 +17,7 @@
   </thead>
   <tbody>
     <tr><td>軍</td><td>東軍</td></tr>
-    <tr><td>区分</td><td>架空拡張マップ追加武将</td></tr>
+    <tr><td>区分</td><td>関ヶ原基本武将</td></tr>
     <tr><td>兵数</td><td>4,500</td></tr>
     <tr><td>開始士気</td><td>98</td></tr>
     <tr><td>攻撃</td><td>68</td></tr>

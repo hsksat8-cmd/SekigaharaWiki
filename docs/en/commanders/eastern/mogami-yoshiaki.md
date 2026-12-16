@@ -22,7 +22,7 @@
   </thead>
   <tbody>
     <tr><td>Army</td><td>Eastern Army</td></tr>
-    <tr><td>Category</td><td>Additional commander for the fictional expanded map</td></tr>
+    <tr><td>Category</td><td>Additional commander for Fictional Grand Battle scenarios</td></tr>
     <tr><td>Troops</td><td>7,000</td></tr>
     <tr><td>Starting morale</td><td>82</td></tr>
     <tr><td>Attack</td><td>80</td></tr>

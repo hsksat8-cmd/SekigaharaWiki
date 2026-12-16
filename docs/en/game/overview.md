@@ -62,7 +62,7 @@ Ctrl + left click activates a zoom mode with animated soldiers. Ctrl + mouse whe
 
 ## Version 3.1.0
 
-The standard map includes defensive fences on Mt. Sasao with individual durability. The roster now includes 32 standard-map commanders and 12 additional expanded-map commanders (excluding user commanders). See [Commander List](../commanders/index.md) and [Version 3.1.0](../updates/v3.1.0.md).
+The standard map includes defensive fences on Mt. Sasao with individual durability. The roster now includes 32 core Sekigahara commanders and 12 additional commanders for Fictional Grand Battle scenarios (excluding user commanders). See [Commander List](../commanders/index.md) and [Version 3.1.0](../updates/v3.1.0.md).
 
 ## Version 3.1.1
 

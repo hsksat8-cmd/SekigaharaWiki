@@ -2,7 +2,7 @@
 
 [Back to Commander List](../index.md)
 
-Additional commanders appear only in expanded-map scenarios.
+These additional commanders are included by default in Fictional Grand Battle scenarios.
 
 ## Standard Map
 
@@ -26,7 +26,7 @@ Additional commanders appear only in expanded-map scenarios.
 | Ankokuji Ekei | West | 1,800 | 98 | 60 | 68 | 72 | [View](ankokuji-ekei.md) |
 | Chosokabe Morichika | West | 6,600 | 97 | 68 | 68 | 72 | [View](chosokabe-morichika.md) |
 
-## Additional Expanded-Map Commanders
+## Additional Commanders for Fictional Grand Battle Scenarios
 
 | Commander | Army | Troops | Morale | Atk | Def | Discipline | Details |
 |---|---|---:|---:|---:|---:|---:|---|

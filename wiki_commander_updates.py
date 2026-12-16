@@ -72,7 +72,7 @@ def on_page_markdown(markdown, page, config, files):
             regex = r'(<tr><td>' + re.escape(key) + r'</td><td>)[^<]*(</td></tr>)'
             markdown = re.sub(regex, lambda m:m.group(1)+value+m.group(2),markdown,count=1)
             cat_key = 'Category' if en else '区分'
-            cat_val = ('Additional commander for the fictional expanded map' if info['expanded'] else 'Core Sekigahara commander') if en else ('架空拡張マップ追加武将' if info['expanded'] else '関ヶ原基本武将')
+            cat_val = ('Additional commander for Fictional Grand Battle scenarios' if info['expanded'] else 'Core Sekigahara commander') if en else ('架空大戦系追加武将' if info['expanded'] else '関ヶ原基本武将')
             cat_regex = r'(<tr><td>' + re.escape(cat_key) + r'</td><td>)[^<]*(</td></tr>)'
             markdown = re.sub(cat_regex, lambda m:m.group(1)+cat_val+m.group(2),markdown,count=1)
     elif re.fullmatch(r'(?:en/)?commanders/user/user-commander-[123]\.md', path):

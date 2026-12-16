@@ -2,7 +2,7 @@
 
 [日本語版](../../scenarios/index.md)
 
-The game contains 20 built-in scenarios. Standard-map scenarios vary the behavior of the Mori, Kobayakawa and Shimazu forces and other initial conditions. Fictional Grand Battle scenarios use a larger map, while Formation Experiments compare user commanders. This guide describes the default settings; subscenarios and player orders may alter the outcome.
+The game contains 20 built-in scenarios. Standard-map scenarios vary the behavior of the Mori, Kobayakawa and Shimazu forces and other initial conditions. Fictional Grand Battle scenarios add commanders and shuffle deployment slots, while Formation Experiments compare user commanders. This guide describes the default settings; subscenarios and player orders may alter the outcome.
 
 ## Observation, participation and defection
 
@@ -43,13 +43,13 @@ In the fictional grand battles, Kobayakawa begins observing and is checked for p
 
 ## Fictional Grand Battle scenarios
 
-These scenarios use a map four times the size of the standard battlefield and add prominent daimyo to the Sekigahara forces. Eligible commanders are shuffled among deployment slots according to side and unit size. Initial targets and target-lock durations follow the slots.
+These scenarios add prominent daimyo to the Sekigahara forces. The map is the same size as in the standard scenarios. Eligible commanders are shuffled among deployment slots according to side and unit size. Initial targets and target-lock durations follow the slots.
 
 Mori begins active. Kobayakawa and his four followers begin observing; from turn 500 they are checked each turn for participation on either side. This is a choice of side while observing, distinct from a unit already fighting for the West defecting later. The cumulative probability of participation after 200 checks is 50%. The side with fewer losses has the greater probability of receiving the force.
 
 | Scenario | Summary |
 |---|---|
-| [Fictional Grand Battle](fictional-grand-battle.md) | Four-times-larger map using baseline commander abilities and shuffled deployment slots. |
+| [Fictional Grand Battle](fictional-grand-battle.md) | Uses baseline commander abilities and shuffled deployment slots. |
 | [Random Fictional Grand Battle](random-fictional-war.md) | Adds randomized morale and other traits to Fictional Grand Battle. |
 | [Random Fictional Grand Battle with Troop Counts](random-fictional-war-with-troop-counts.md) | Adds individual troop-count variation to Random Fictional Grand Battle while preserving each army’s total under the allocation rules. |
 

@@ -44,7 +44,7 @@ Fixed-ability commander data, banners, portraits, biographies, and character des
 | Ankokuji Ekei | West | 1,800 | 98 | 60 | 68 | 72 | [View](western/ankokuji-ekei.md) |
 | Chosokabe Morichika | West | 6,600 | 97 | 68 | 68 | 72 | [View](western/chosokabe-morichika.md) |
 
-## Additional Commanders in the Fictional Expanded Map
+## Additional Commanders for Fictional Grand Battle Scenarios
 
 Starting with V3.1.1, additional commanders arrive in sequence along the eastern and western roads. The arrival direction of historical commanders is determined by the location of their domains; players can select the arrival direction for user commanders. Commanders added during battle arrive in sequence, no earlier than 30 turns after being added.
 

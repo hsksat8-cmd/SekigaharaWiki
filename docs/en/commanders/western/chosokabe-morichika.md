@@ -17,7 +17,7 @@
   </thead>
   <tbody>
     <tr><td>Army</td><td>Western Army</td></tr>
-    <tr><td>Category</td><td>Additional commander on the expanded map</td></tr>
+    <tr><td>Category</td><td>Core Sekigahara commander</td></tr>
     <tr><td>Troops</td><td>6,600</td></tr>
     <tr><td>Starting morale</td><td>97</td></tr>
     <tr><td>Attack</td><td>68</td></tr>

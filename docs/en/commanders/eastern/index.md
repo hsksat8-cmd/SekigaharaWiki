@@ -2,7 +2,7 @@
 
 [Back to Commander List](../index.md)
 
-Additional commanders appear only in expanded-map scenarios.
+These additional commanders are included by default in Fictional Grand Battle scenarios.
 
 ## Standard Map
 
@@ -24,7 +24,7 @@ Additional commanders appear only in expanded-map scenarios.
 | Tsutsui Sadatsugu | East | 2,850 | 74 | 70 | 72 | 74 | [View](tsutsui-sadatsugu.md) |
 | Terazawa Hirotaka | East | 2,400 | 76 | 72 | 78 | 82 | [View](terazawa-hirotaka.md) |
 
-## Additional Expanded-Map Commanders
+## Additional Commanders for Fictional Grand Battle Scenarios
 
 | Commander | Army | Troops | Morale | Atk | Def | Discipline | Details |
 |---|---|---:|---:|---:|---:|---:|---|
