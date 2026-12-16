@@ -2,6 +2,10 @@
 
 [日本語版](../../scenarios/mori-active.md)
 
-Mori Hidemoto and Kikkawa Hiroie do not remain on the sidelines after the battle begins and instead advance as part of the Western Army. The Western Army starts with +8 morale. Kobayakawa retains the normal possibility of defecting.
+Mori and Kikkawa begin active for the Western Army; the other two Mori followers act with Mori. Kobayakawa starts observing and can defect or join the West. Western initial morale receives a +8 adjustment.
 
-Version 2.8.0 portrays a what-if battle **north of Mount Nangu** when Mori Hidemoto's unit joins the fighting on the standard map. [Ankokuji Ekei](../commanders/western/ankokuji-ekei.md) also appears as a Western Army commander.
+## Related Pages
+
+- [Mori Joins](mori-joins.md)
+- [Mori Active, Kobayakawa Observes](mori-active-kobayakawa-observes.md)
+- [Scenario List and Common Rules](index.md)

@@ -2,56 +2,72 @@
 
 [日本語版](../../scenarios/index.md)
 
-Scenario names below match the names shown in the game's English scenario menu.
+The game contains 20 built-in scenarios. Standard-map scenarios vary the behavior of the Mori, Kobayakawa and Shimazu forces and other initial conditions. Fictional Grand Battle scenarios use a larger map, while Formation Experiments compare user commanders. This guide describes the default settings; subscenarios and player orders may alter the outcome.
 
-Version 2.8.0 adds a hypothetical battle **north of Mount Nangu** when Mori Hidemoto's unit participates on the standard map, adjusts the timing of Tokugawa Ieyasu's advance and Kobayakawa Hideaki's defection, and adds [Ankokuji Ekei](../commanders/western/ankokuji-ekei.md) to the Western Army.
+## Observation, participation and defection
 
-On the V3.0.0 standard map, defensive fences have been added to Mt. Sasao. Western Army units whose commander-in-chief or commander dot is inside the fenced area are exempt from flank and rear engagement detection. The Ukita and Konishi units start with the Retreat tactic in default standard-map scenarios. See [Flank and Rear Engagement](../systems/flank-rear-engagement.md).
+When a scenario name says Kobayakawa Observes, Kobayakawa Hideaki and his four accompanying units remain on the sidelines for the entire battle. Mori Observes similarly keeps Mori Hidemoto and his three accompanying units observing. Kobayakawa and Mori Observe applies both restrictions.
 
-In V3.0.0, the wider rear engagement sector and increased morale penalty make large units more vulnerable in chaotic fictional battles. Eastern Army troop numbers have been increased compared with previous versions to maintain balance.
+A name without Observes does not by itself mean that either force will join. In many standard-map scenarios both begin by observing and may act later if their conditions and probability checks are met. They may remain inactive until the battle ends. A force described as Active or Fights for the West begins the battle active.
 
-V3.1.0 adds Oda Hidenobu and Masuda Nagamori to the Western Army in fictional scenarios and adjusts reference troop counts. See [Fictional Grand Battle](fictional-grand-battle.md) for the current roster.
+Kobayakawa can defect in Historical; Historical, Eastern Advantage; Historical, Western Advantage; Mori Joins; Mori Active; Shimazu Active; Fully Random; and Fully Random with Troop Counts. He begins observing and can instead join the Western Army; once he joins the West, he no longer defects. In the Kobayakawa Fights for the West scenarios and Mori and Kobayakawa Fight for the West, he begins active for the West and cannot defect.
 
-Starting with V3.1.1, additional commanders arrive in sequence along the eastern and western roads. The arrival direction of historical commanders is determined by the location of their domains; players can select the arrival direction for user commanders. Commanders added during battle arrive in sequence, no earlier than 30 turns after being added.
+The Mori followers are Kikkawa Hiroie, Chosokabe Morichika and Ankokuji Ekei. The Kobayakawa followers are Wakisaka Yasuharu, Kutsuki Mototsuna, Ogawa Suketada and Akaza Naoyasu.
 
-## Basic and Army Advantage
+In the fictional grand battles, Kobayakawa begins observing and is checked for participation on either side from turn 500. This is a choice of side while observing, distinct from the standard-map defection checks. Formation Experiments compare user commanders.
 
-| Scenario | Summary |
-|---|---|
-| [Historical](historical.md) | Standard Sekigahara deployment. The Eastern Army starts at +3 morale, and Kobayakawa may defect depending on the battle situation. |
-| [Historical — Western Advantage](western-advantage.md) | Western Army starts at +7 morale. Kobayakawa is less likely to defect, while Mori and Shimazu are more likely to move. |
-| [Historical — Eastern Advantage](eastern-advantage.md) | Eastern Army +5, Western Army -5. Kobayakawa and the chain defections are more likely, helping the Eastern Army seize the initiative early. |
-
-## Kobayakawa, Mori, and Shimazu Behavior
+## Standard-map scenarios
 
 | Scenario | Summary |
 |---|---|
-| [Kobayakawa Observes](kobayakawa-neutral.md) | Kobayakawa's main unit and four accompanying units remain on the sidelines and do not defect. |
-| [Kobayakawa and Mori Observe](kobayakawa-mori-observe.md) | Kobayakawa, Mori Hidemoto, and Kikkawa Hiroie tend to remain on the sidelines. This is currently the only scenario available in the trial version. |
-| [Mori Joins](mori-joins.md) | Mori has a higher chance of joining than normal; Western Army starts at +4 morale. |
-| [Shimazu Active](shimazu-active.md) | Shimazu begins in an active state and is more likely to take part on the central and southern fronts. |
-| [Mori Active](mori-active.md) | Mori Hidemoto and Kikkawa Hiroie advance for the Western Army from the start; Western Army begins at +8 morale. |
-| [Mori Active, Kobayakawa Observes](mori-active-kobayakawa-observes.md) | Mori participates actively while Kobayakawa continues to observe. |
-| [Kobayakawa Fights for the West](kobayakawa-western.md) | Kobayakawa and four accompanying units attack for the Western Army immediately; Western Army +10, Eastern Army -3. |
-| [Kobayakawa Fights for the West, Mori Observes](kobayakawa-western-mori-observes.md) | Kobayakawa fights actively for the Western Army while the Mori Hidemoto and Kikkawa Hiroie units remain observers until the end. |
-| [User Commander Crane Wing — Kobayakawa Fights for the West, Mori Observes](user-crane-kobayakawa-western-mori-observes.md) | Adds User Commander 1 (7,500 troops, Crane Wing, 30% matchlocks) for player-directed intervention alongside Kobayakawa's offensive. |
-| [Mori and Kobayakawa Fight for the West](mori-kobayakawa-western.md) | Mori and Kobayakawa actively fight for the Western Army; Western Army +14, Eastern Army -6. |
+| [Historical](historical.md) | The East starts with a modest advantage (+3 initial morale). Mori and Kobayakawa may act after initially observing. |
+| [Historical, Eastern Advantage](eastern-advantage.md) | Initial morale: +5 East, −5 West. Kobayakawa and related defections are more likely; Mori is less likely to join. |
+| [Historical, Western Advantage](western-advantage.md) | Initial morale: +7 West. Kobayakawa is less likely to defect, and Mori may join. |
+| [Fully Random](random.md) | Randomizes morale, aggression, loyalty, hesitation and other traits, as well as conditions for observers to join. |
+| [Fully Random with Troop Counts](random-with-troop-counts.md) | Adds random troop allocation to Fully Random while preserving each army’s total under the allocation rules. |
 
-## Fictional and Random Battles
+## Scenarios emphasizing Mori, Kobayakawa and Shimazu
 
 | Scenario | Summary |
 |---|---|
-| [Fully Random](random.md) | Randomizes each commander's morale, aggressiveness, loyalty, and hesitation on the standard deployment. |
-| [Fully Random with Troop Counts](random-with-troop-counts.md) | Adds randomized troop allocation among units while preserving each army's total strength. |
-| [Fictional Grand Battle](fictional-grand-battle.md) | Uses fixed commander attributes and base troop counts on the four-times-larger battlefield, while shuffling designated starting-position slots. |
-| [Random Fictional Grand Battle](random-fictional-war.md) | Uses a battlefield four times larger, adds extra daimyo, and varies traits and starting positions. |
-| [Random Fictional Grand Battle with Troop Counts](random-fictional-war-with-troop-counts.md) | Adds unit-by-unit troop-count variation to Random Fictional Grand Battle. |
+| [Mori Joins](mori-joins.md) | Mori is checked each turn, with a 50% cumulative chance of joining after 60 checks. Kobayakawa may defect or join the West. |
+| [Mori Joins, Kobayakawa Observes](kobayakawa-neutral.md) | Mori joins at the same rate as in Mori Joins. Kobayakawa’s force observes until the end and does not defect. |
+| [Kobayakawa and Mori Observe](kobayakawa-mori-observe.md) | Both forces and their accompanying units observe until the end. |
+| [Shimazu Active](shimazu-active.md) | Shimazu begins active. Mori and Kobayakawa follow separate participation rules. |
+| [Mori Active](mori-active.md) | Mori begins active; initial Western morale +8. Kobayakawa may defect or join the West. |
+| [Mori Active, Kobayakawa Observes](mori-active-kobayakawa-observes.md) | Mori begins active for the West; Kobayakawa observes until the end. |
+| [Kobayakawa Fights for the West](kobayakawa-western.md) | Kobayakawa begins active for the West and cannot defect. Mori may join later. |
+| [Kobayakawa Fights for the West, Mori Observes](kobayakawa-western-mori-observes.md) | Kobayakawa begins active for the West; Mori observes until the end. |
+| [User Commander Crane Wing — Kobayakawa Fights for the West, Mori Observes](user-crane-kobayakawa-western-mori-observes.md) | Adds Western User Commander 1 (7,500 troops, Crane Wing formation) to the preceding scenario. |
+| [Mori and Kobayakawa Fight for the West](mori-kobayakawa-western.md) | Both forces begin active for the West; Kobayakawa cannot defect. Initial morale: +14 West, −6 East. |
 
-## Testing
+## Fictional Grand Battle scenarios
+
+These scenarios use a map four times the size of the standard battlefield and add prominent daimyo to the Sekigahara forces. Eligible commanders are shuffled among deployment slots according to side and unit size. Initial targets and target-lock durations follow the slots.
+
+Mori begins active. Kobayakawa and his four followers begin observing; from turn 500 they are checked each turn for participation on either side. This is a choice of side while observing, distinct from a unit already fighting for the West defecting later. The cumulative probability of participation after 200 checks is 50%. The side with fewer losses has the greater probability of receiving the force.
 
 | Scenario | Summary |
 |---|---|
-| [Formation Experiment 1](formation-experiment-1.md) | One-on-one formation comparison using User Commander 1 and User Commander 2. |
-| [Formation Experiment 2](formation-experiment-2.md) | Swaps the two armies' starting positions from Formation Experiment 1 for comparison. |
+| [Fictional Grand Battle](fictional-grand-battle.md) | Four-times-larger map using baseline commander abilities and shuffled deployment slots. |
+| [Random Fictional Grand Battle](random-fictional-war.md) | Adds randomized morale and other traits to Fictional Grand Battle. |
+| [Random Fictional Grand Battle with Troop Counts](random-fictional-war-with-troop-counts.md) | Adds individual troop-count variation to Random Fictional Grand Battle while preserving each army’s total under the allocation rules. |
 
-In V3.1.0 each defensive fence on Mt. Sasao has its own durability value and disappears individually when that value reaches zero. Eastern Army dots outside a fence and within 1.35 units of it are included in flank and rear engagement detection for their respective units.
+## Formation Experiments
+
+| Scenario | Summary |
+|---|---|
+| [Formation Experiment 1](formation-experiment-1.md) | A duel between User Commanders 1 and 2 for comparing formations, tactics and deployment positions. |
+| [Formation Experiment 2](formation-experiment-2.md) | Swaps the deployment positions of User Commanders 1 and 2 to compare the effect of positioning. |
+
+Formation Experiment results are excluded from the commander high-score ranking.
+
+## Other standard-map rules
+
+Where Kobayakawa can defect under standard-map rules, defection checks begin on turn 180. Permanent-observation and active-West scenarios use their own rules.
+
+In ordinary standard-map scenarios, an observing Shimazu unit becomes eligible for a participation check when Ieyasu's troops fall below 75% of their initial strength. The fully random scenarios and Shimazu Active use different settings.
+
+After Mori joins, certain units may receive special waiting or escort orders. An explicit player objective overrides the relevant scripted objective. Subscenario settings and player orders can change how a battle unfolds.
+
+See [Sub-Scenarios](../gameplay/subscenarios.md) for changing the deployment and initial conditions, and [Unit Tactics](../systems/unit-tactics.md) for the distinction between the assigned tactic and actual behavior.

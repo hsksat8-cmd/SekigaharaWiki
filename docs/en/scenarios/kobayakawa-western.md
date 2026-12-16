@@ -2,4 +2,10 @@
 
 [日本語版](../../scenarios/kobayakawa-western.md)
 
-Kobayakawa's main unit and four accompanying units launch an offensive for the Western Army immediately after the battle begins. No defection occurs. With the Western Army starting at +10 morale and the Eastern Army at -3, the Western Army can apply heavy pressure from the Mount Matsuo area.
+Kobayakawa and his four accompanying units begin active for the West and cannot defect. Mori begins observing but may join later under the normal conditions.
+
+## Related Pages
+
+- [Kobayakawa Fights for the West, Mori Observes](kobayakawa-western-mori-observes.md)
+- [Mori and Kobayakawa Fight for the West](mori-kobayakawa-western.md)
+- [Scenario List and Common Rules](index.md)

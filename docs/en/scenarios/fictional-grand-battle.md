@@ -2,20 +2,19 @@
 
 [日本語版](../../scenarios/fictional-grand-battle.md)
 
-This fictional grand battle uses a battlefield four times larger and adds 12 additional commander units to all units from the Sekigahara battlefield.
+Uses commanders' baseline abilities with shuffled deployment slots. Starting positions and opponents vary as slots are exchanged.
 
-- Commander attributes and base troop counts are fixed; the table below lists the documented commander reference values. No random attribute modifiers are applied.
-- Starting-position slots are randomly exchanged within designated groups on the same side.
-- Kobayakawa Hideaki and his four accompanying units remain on the sidelines for the first 400 turns. Over the following 200 turns, they join with a cumulative 50% probability. They are more likely to join the army that has suffered fewer losses at that point.
-- Unlike **Random Fictional Grand Battle with Troop Counts**, troop counts are not randomized.
-- Starting with Version 2.7.0, **four medium-sized units** are randomly converted into [All-Cavalry Units](../systems/all-cavalry-units.md).
-- The commander reference values in the table sum to 126,350 Eastern and 141,650 Western troops (268,000 combined). These are roster sums, not independently verified V3.1.0 scenario totals. The exact scenario-specific balancing adjustments have not been provided. Units selected as All-Cavalry receive a 15% troop reduction.
+## Common Fictional Grand Battle Rules
 
-The table uses the documented starting-morale values from the commander roster and the supplied reference settings. Actual scenario starting values may differ. Abbreviations in the table are Agg = Aggressiveness and Hes = Hesitation.
+These scenarios use a map four times the size of the standard battlefield and add prominent daimyo to the Sekigahara forces. Eligible commanders are shuffled among deployment slots according to side and unit size. Initial targets and target-lock durations follow the slots.
 
-In V3.0.0, the wider rear engagement sector and increased morale penalty make large units more vulnerable in chaotic fictional battles. Eastern Army troop numbers have been increased compared with previous versions to maintain balance.
+Mori begins active. Kobayakawa and his four followers begin observing; from turn 500 they are checked each turn for participation on either side. This is a choice of side while observing, distinct from a unit already fighting for the West defecting later. The cumulative probability of participation after 200 checks is 50%. The side with fewer losses has the greater probability of receiving the force.
 
-## Eastern Army
+## Commander Reference Data
+
+The following tables retain the documented commander reference values, not the actual adjusted troop counts or morale at the start of a particular battle. The reference troop totals are 126,350 for the Eastern Army and 141,650 for the Western Army (268,000 combined). Agg = Aggressiveness; Hes = Hesitation.
+
+### Eastern Army
 
 | Commander | Troops | Starting Morale | Atk | Def | Agg | Loyalty | Hes | Discipline | Command Confidence |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
@@ -39,7 +38,7 @@ In V3.0.0, the wider rear engagement sector and increased morale penalty make la
 | Kato Kiyomasa | 10,000 | 107 | 92 | 78 | 92 | 88 | 8 | 78 | 80 |
 | Mogami Yoshiaki | 7,000 | 82 | 80 | 84 | 76 | 84 | 18 | 84 | 86 |
 
-## Western Army
+### Western Army
 
 | Commander | Troops | Starting Morale | Atk | Def | Agg | Loyalty | Hes | Discipline | Command Confidence |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
@@ -71,7 +70,8 @@ In V3.0.0, the wider rear engagement sector and increased morale penalty make la
 
 ## Related Pages
 
-- [All-Cavalry Units](../systems/all-cavalry-units.md)
 - [Random Fictional Grand Battle](random-fictional-war.md)
 - [Random Fictional Grand Battle with Troop Counts](random-fictional-war-with-troop-counts.md)
+- [All-Cavalry Units](../systems/all-cavalry-units.md)
 - [Commander List](../commanders/index.md)
+- [Scenario List](index.md)

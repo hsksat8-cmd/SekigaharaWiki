@@ -2,4 +2,10 @@
 
 [日本語版](../../scenarios/mori-active-kobayakawa-observes.md)
 
-The Mori forces participate actively while the Kobayakawa forces continue to observe. The Western Army's right-side front is strengthened, but Kobayakawa's large force does not enter the fighting.
+The Mori force begins active for the West. Kobayakawa and his four accompanying units observe until the end and do not defect.
+
+## Related Pages
+
+- [Mori Active](mori-active.md)
+- [Mori Joins, Kobayakawa Observes](kobayakawa-neutral.md)
+- [Scenario List and Common Rules](index.md)

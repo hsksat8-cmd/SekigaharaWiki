@@ -2,10 +2,18 @@
 
 [日本語版](../../scenarios/random-fictional-war-with-troop-counts.md)
 
-Adds unit-by-unit troop-count variation to Random Fictional Grand Battle. Total troop strength for each army is preserved, but individual unit sizes change. Kobayakawa's main unit and four accompanying units are excluded from the random troop-count changes.
+Also varies individual unit troop counts while preserving each army's total under the scenario's allocation rules.
 
-Starting with Version 2.7.0, **four medium-sized units** are randomly converted into [All-Cavalry Units](../systems/all-cavalry-units.md). Units converted in this way receive the 15% troop-strength reduction.
+## Common Fictional Grand Battle Rules
 
-In V3.0.0, the wider rear engagement sector and increased morale penalty make large units more vulnerable in chaotic fictional battles. Eastern Army troop numbers have been increased compared with previous versions to maintain balance.
+These scenarios use a map four times the size of the standard battlefield and add prominent daimyo to the Sekigahara forces. Eligible commanders are shuffled among deployment slots according to side and unit size. Initial targets and target-lock durations follow the slots.
 
-V3.1.0 adds Oda Hidenobu and Masuda Nagamori to the Western Army in fictional scenarios and adjusts reference troop counts. See [Fictional Grand Battle](fictional-grand-battle.md) for the current roster.
+Mori begins active. Kobayakawa and his four followers begin observing; from turn 500 they are checked each turn for participation on either side. This is a choice of side while observing, distinct from a unit already fighting for the West defecting later. The cumulative probability of participation after 200 checks is 50%. The side with fewer losses has the greater probability of receiving the force.
+
+## Related Pages
+
+- [Fictional Grand Battle](fictional-grand-battle.md)
+- [Random Fictional Grand Battle](random-fictional-war.md)
+- [All-Cavalry Units](../systems/all-cavalry-units.md)
+- [Commander List](../commanders/index.md)
+- [Scenario List](index.md)

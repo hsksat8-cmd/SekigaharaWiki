@@ -1,15 +1,10 @@
-
 # User Commander Crane Wing — Kobayakawa Fights for the West, Mori Observes
 
 [日本語版](../../scenarios/user-crane-kobayakawa-western-mori-observes.md)
 
-This uses the same scenario conditions as [Kobayakawa Fights for the West, Mori Observes](kobayakawa-western-mori-observes.md), while adding User Commander 1 to the Western Army.
+Kobayakawa's force starts active for the West and cannot defect. Mori's force observes until the end. By default, Western User Commander 1 participates with 7,500 troops in Crane Wing formation.
 
-- Troops: 7,500
-- Initial formation: Crane Wing
-- Matchlock ratio: 30%
-- Initial wait: 75 turns
-- Formation hold: 50 turns
-- Then advances toward the assigned point
+## Related Pages
 
-It is intended for player-directed intervention: a Crane Wing unit supports and coordinates with Kobayakawa’s Western offensive while the Mori forces remain observers.
+- [Kobayakawa Fights for the West, Mori Observes](kobayakawa-western-mori-observes.md)
+- [Scenario List and Common Rules](index.md)

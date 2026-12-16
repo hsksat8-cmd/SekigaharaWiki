@@ -2,8 +2,11 @@
 
 [日本語版](../../scenarios/kobayakawa-mori-observe.md)
 
-In addition to Kobayakawa, Mori Hidemoto and Kikkawa Hiroie also tend to remain on the sidelines. Large-scale flank fighting is less likely, making this the scenario most focused on the central battle. It is currently the only scenario available in the trial version.
+Both Mori and his three accompanying units, and Kobayakawa and his four accompanying units, observe until the end. The battle centers on the remaining forces.
 
 !!! note "Trial Version"
     In the trial version, only this **Kobayakawa and Mori Observe** scenario can be selected, and only one user commander unit can be added. Only **User Commander 1** can be added and controlled, and its troop count is fixed at **10,000**.
 
+## Related Pages
+
+- [Scenario List and Common Rules](index.md)

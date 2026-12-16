@@ -2,12 +2,18 @@
 
 [日本語版](../../scenarios/random-fictional-war.md)
 
-Uses a battlefield four times larger and adds 12 additional commander units, including Uesugi, Date, Maeda, Tachibana, and Niwa. In addition to morale and commander traits, unit starting positions are shuffled within designated areas. The Kobayakawa forces observe for the first 400 turns, then over the following 200 turns join the side that has suffered fewer losses according to a probability calibrated to reach a cumulative 50% chance.
+Adds randomized morale and other commander traits to the shuffled deployment slots.
 
-Starting with Version 2.7.0, **four medium-sized units** are randomly converted into [All-Cavalry Units](../systems/all-cavalry-units.md). Units converted in this way receive the 15% troop-strength reduction.
+## Common Fictional Grand Battle Rules
 
-For a comparison using fixed commander attributes and base troop counts, use [Fictional Grand Battle](fictional-grand-battle.md).
+These scenarios use a map four times the size of the standard battlefield and add prominent daimyo to the Sekigahara forces. Eligible commanders are shuffled among deployment slots according to side and unit size. Initial targets and target-lock durations follow the slots.
 
-In V3.0.0, the wider rear engagement sector and increased morale penalty make large units more vulnerable in chaotic fictional battles. Eastern Army troop numbers have been increased compared with previous versions to maintain balance.
+Mori begins active. Kobayakawa and his four followers begin observing; from turn 500 they are checked each turn for participation on either side. This is a choice of side while observing, distinct from a unit already fighting for the West defecting later. The cumulative probability of participation after 200 checks is 50%. The side with fewer losses has the greater probability of receiving the force.
 
-V3.1.0 adds Oda Hidenobu and Masuda Nagamori to the Western Army in fictional scenarios and adjusts reference troop counts. See [Fictional Grand Battle](fictional-grand-battle.md) for the current roster.
+## Related Pages
+
+- [Fictional Grand Battle](fictional-grand-battle.md)
+- [Random Fictional Grand Battle with Troop Counts](random-fictional-war-with-troop-counts.md)
+- [All-Cavalry Units](../systems/all-cavalry-units.md)
+- [Commander List](../commanders/index.md)
+- [Scenario List](index.md)

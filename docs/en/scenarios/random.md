@@ -2,4 +2,9 @@
 
 [日本語版](../../scenarios/random.md)
 
-Uses the standard-size Sekigahara map and standard deployment while randomizing each commander's morale, aggressiveness, loyalty, and hesitation. Kobayakawa begins by observing and then, between turns 20 and 200, joins or defects according to a probability calibrated to reach a cumulative 50% chance over that period.
+Commander morale, aggression, loyalty, hesitation and other traits receive random adjustments; the conditions for observers to join can vary. Mori and Kobayakawa are not fixed as permanent observers. Kobayakawa may defect to the East from turn 180 or join the West.
+
+## Related Pages
+
+- [Fully Random with Troop Counts](random-with-troop-counts.md)
+- [Scenario List and Common Rules](index.md)

@@ -1,5 +1,10 @@
-# Historical — Western Advantage
+# Historical, Western Advantage
 
 [日本語版](../../scenarios/western-advantage.md)
 
-The Western Army starts with +7 morale. Kobayakawa's defection and the chain defections are less likely, while the Mori and Shimazu forces are more likely to move. The Western Army is stronger in frontal combat, centered on the Ukita and Otani units.
+The Western Army starts with an advantage. Kobayakawa is less likely to defect, and Mori may join. Neither force is required to observe until the end. The Western initial morale adjustment is +7.
+
+## Related Pages
+
+- [Historical](historical.md)
+- [Scenario List and Common Rules](index.md)

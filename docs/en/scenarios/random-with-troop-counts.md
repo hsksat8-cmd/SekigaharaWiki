@@ -2,4 +2,9 @@
 
 [日本語版](../../scenarios/random-with-troop-counts.md)
 
-Adds randomized troop allocations to Fully Random while preserving the total troop strength of each army. Even with the same army totals, the shape of the front changes depending on which units receive the largest forces.
+Uses Fully Random's rules and also varies individual unit troop counts while preserving each army's total under the scenario's allocation rules. Mori and Kobayakawa follow the same observation and participation rules as Fully Random.
+
+## Related Pages
+
+- [Fully Random](random.md)
+- [Scenario List and Common Rules](index.md)

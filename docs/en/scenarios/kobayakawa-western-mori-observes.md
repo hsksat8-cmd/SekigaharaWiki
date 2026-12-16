@@ -1,6 +1,11 @@
-
 # Kobayakawa Fights for the West, Mori Observes
 
 [日本語版](../../scenarios/kobayakawa-western-mori-observes.md)
 
-This is almost the same as the [Kobayakawa Fights for the West](kobayakawa-western.md) scenario; the only difference is that the Mori Hidemoto and Kikkawa Hiroie units remain observers until the end.
+Kobayakawa and his four accompanying units begin active for the West and cannot defect. Mori and his three accompanying units observe until the end.
+
+## Related Pages
+
+- [Kobayakawa Fights for the West](kobayakawa-western.md)
+- [User Commander Crane Wing — Kobayakawa Fights for the West, Mori Observes](user-crane-kobayakawa-western-mori-observes.md)
+- [Scenario List and Common Rules](index.md)
