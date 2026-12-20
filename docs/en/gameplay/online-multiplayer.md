@@ -4,6 +4,9 @@
 
 In Sekigahara: What-If Battle Simulator's online multiplayer mode, you face another player as the Eastern or Western Army. You can play against friends, join public lobbies, or find opponents through matchmaking for ranked matches.
 
+![Initial deployment in online multiplayer mode](../../assets/images/online-multiplayer-en.webp){ .wiki-image }
+<p class="image-caption">Online multiplayer screen before battle</p>
+
 ## Basic Match Rules
 
 Each army fields a commander-in-chief's unit and five User Commander units (User Commanders 1–5). Your objective is to defeat the enemy commander-in-chief while protecting your own. You cannot issue orders to your commander-in-chief's unit, which is controlled by the AI.
