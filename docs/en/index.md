@@ -12,9 +12,9 @@ Deployments, concentration of force, encirclement, defeat in detail, and central
 
 </div>
 
-## Latest: Version 3.1.1
+## Latest: Version 3.2.0
 
-Additional commanders now arrive in sequence via eastern and western roads, and official benchmark records are available in the rankings. See [Version 3.1.1 release notes](updates/v3.1.1.md).
+Online multiplayer mode has been added, and the battle records table now displays ranking records for all users. See [Online Multiplayer Mode](gameplay/online-multiplayer.md) for match modes and rules, and the [Version 3.2.0 release notes](updates/v3.2.0.md) for the update details.
 
 ## Main Features
 
@@ -29,6 +29,7 @@ Additional commanders now arrive in sequence via eastern and western roads, and 
 
 - Watch large battles represented by soldier dots or animated soldiers
 - Observe the battle or command the Eastern or Western Army
+- Play online against friends, join public lobbies, or find opponents through matchmaking
 - Edit initial deployments, objectives, and waiting times
 - Save, import, and export groups of sub-scenarios
 - Follow real-time subtitles and commander details
@@ -55,6 +56,7 @@ If this is your first visit, the following order provides the clearest introduct
 | Differences between scenarios | [Scenario List](scenarios/index.md) |
 | Commander statistics and characteristics | [Commander List](commanders/index.md) |
 | Create battles with your own conditions | [Sub-Scenarios](gameplay/subscenarios.md) |
+| Learn how to start online matches and how they work | [Online Multiplayer Mode](gameplay/online-multiplayer.md) |
 | View battle records and rankings | [Results and Rankings](gameplay/results-and-rankings.md) |
 | Check recent changes | [Update History](updates/index.md) |
 | View images and videos | [Image Gallery](reference/gallery.md) / [YouTube](https://www.youtube.com/@IFHistorySim) |

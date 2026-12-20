@@ -39,6 +39,7 @@ nav:
       - 基本戦術: gameplay/tactics.md
       - サブシナリオ: gameplay/subscenarios.md
       - 戦績とランキング: gameplay/results-and-rankings.md
+  - オンライン対戦モード: gameplay/online-multiplayer.md
   - 戦闘システム:
       - 概要: systems/index.md
       - 兵種: systems/unit-types.md
@@ -150,6 +151,7 @@ nav:
           - 長宗我部盛親: commanders/western/chosokabe-morichika.md
   - 更新履歴:
       - 一覧: updates/index.md
+      - Version 3.2.0: updates/v3.2.0.md
       - Version 3.1.1: updates/v3.1.1.md
       - Version 3.1.0: updates/v3.1.0.md
       - Version 3.0.0: updates/v3.0.0.md
@@ -202,6 +204,7 @@ nav:
           - Basic Tactics: en/gameplay/tactics.md
           - Sub-Scenarios: en/gameplay/subscenarios.md
           - Results and Rankings: en/gameplay/results-and-rankings.md
+      - Online Multiplayer Mode: en/gameplay/online-multiplayer.md
       - Battle System:
           - Overview: en/systems/index.md
           - Unit Types: en/systems/unit-types.md
@@ -312,6 +315,7 @@ nav:
               - Wakizaka Yasuharu: en/commanders/western/wakizaka-yasuharu.md
       - Updates:
           - History: en/updates/index.md
+          - Version 3.2.0: en/updates/v3.2.0.md
           - Version 3.1.1: en/updates/v3.1.1.md
           - Version 3.1.0: en/updates/v3.1.0.md
           - Version 3.0.0: en/updates/v3.0.0.md

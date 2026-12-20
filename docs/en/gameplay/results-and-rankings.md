@@ -4,6 +4,10 @@
 
 A results table is available after the battle.
 
+Starting with Version 3.2.0, the battle records table displays ranking records for all users.
+
+Online multiplayer matches and matches against the PC are not recorded in the standard battle records table. For ranked matchmaking matches, see the online multiplayer rankings section in [Online Multiplayer Mode](online-multiplayer.md).
+
 ## Determining the Winner
 
 There are two modes for determining the outcome of a battle.

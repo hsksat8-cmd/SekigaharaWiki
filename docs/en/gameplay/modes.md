@@ -2,6 +2,8 @@
 
 [日本語版](../../gameplay/modes.md)
 
+This page describes the play modes for standard scenarios. To face another player as the Eastern or Western Army, see [Online Multiplayer Mode](online-multiplayer.md).
+
 ## Participation
 
 Choose who you control. The side cannot be changed after the battle starts.

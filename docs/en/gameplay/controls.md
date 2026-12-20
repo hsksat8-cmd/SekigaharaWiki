@@ -2,6 +2,8 @@
 
 [日本語版](../../gameplay/controls.md)
 
+The controls below apply to standard scenarios. For match-specific controls and unit settings, see [Online Multiplayer Mode](online-multiplayer.md).
+
 ## Controls and Menus
 
 ### Participation

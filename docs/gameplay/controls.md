@@ -2,6 +2,8 @@
 
 [English version](../en/gameplay/controls.md)
 
+以下は通常のシナリオでの操作です。オンライン対戦専用の操作や部隊設定については、[オンライン対戦モード](online-multiplayer.md)を参照してください。
+
 ## 操作メニュー
 
 ### 参加

@@ -2,6 +2,11 @@
 
 The English version information is translated from the Japanese version information.
 
+## Version 3.2.0
+- Added online multiplayer mode.
+- The battle records table now displays ranking records for all users.
+- [Details](v3.2.0.md)
+
 ## Version 3.1.1
 - Additional commanders arrive sequentially via eastern and western roads; user commanders can select their arrival direction.
 - Commanders added during battle arrive no earlier than 30 turns after addition.
