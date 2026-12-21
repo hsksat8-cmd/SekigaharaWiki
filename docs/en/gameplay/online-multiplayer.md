@@ -7,12 +7,19 @@ In Sekigahara: What-If Battle Simulator's online multiplayer mode, you face anot
 ![Initial deployment in online multiplayer mode](../../assets/images/online-multiplayer-en.webp){ .wiki-image }
 <p class="image-caption">Online multiplayer screen before battle</p>
 
+## Online Multiplayer Demo
+
+This demo shows a match against the AI, illustrating the controls and how battles unfold in online multiplayer mode. Matches between human players offer even deeper tactical gameplay.
+
+[Watch the demo on YouTube](https://youtu.be/gFz0dzRG5bM?si=P4KBsRAsK2-dQNLy)
+
 ## Tips
 
 - We recommend **keeping the Shift key held down** while playing. This prevents pop-ups from appearing when the cursor is over a unit and obstructing your view. All other controls work as usual while Shift is held down. To view a unit’s status pop-up, simply release Shift while the cursor is over that unit.
 - The **Aggressive** and **Charge** tactics are effective for units in favorable situations, such as when they outnumber their opponents or have a terrain advantage. The **Defensive** and **Withdraw** tactics are effective for units at a disadvantage.
 - **Ctrl + left-click** toggles between dot and animation display modes.
 - **Ctrl + mouse wheel** changes the map zoom level.
+- To issue orders to a unit, **right-click** that unit.
 
 !!! warning "Important"
     Online multiplayer mode is only available in the latest version of the game.
