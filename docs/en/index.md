@@ -12,9 +12,11 @@ Deployments, concentration of force, encirclement, defeat in detail, and central
 
 </div>
 
-## Latest: Version 3.2.0
+## Latest: Version 3.2.1
 
-Online multiplayer mode has been added, and the battle records table now displays ranking records for all users. See [Online Multiplayer Mode](gameplay/online-multiplayer.md) for match modes and rules, and the [Version 3.2.0 release notes](updates/v3.2.0.md) for the update details.
+Made minor fixes. See the [Version 3.2.1 release notes](updates/v3.2.1.md).
+
+Version 3.2.0 added online multiplayer mode and introduced ranking records for all users in the battle records table. See [Online Multiplayer Mode](gameplay/online-multiplayer.md) for match modes and rules, and the [Version 3.2.0 release notes](updates/v3.2.0.md) for the update details.
 
 ## Main Features
 

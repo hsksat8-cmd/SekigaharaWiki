@@ -2,6 +2,10 @@
 
 The English version information is translated from the Japanese version information.
 
+## Version 3.2.1
+- Made minor fixes.
+- [Details](v3.2.1.md)
+
 ## Version 3.2.0
 - Added online multiplayer mode.
 - The battle records table now displays ranking records for all users.
