@@ -11,6 +11,8 @@ In Sekigahara: What-If Battle Simulator's online multiplayer mode, you face anot
 
 - We recommend **keeping the Shift key held down** while playing. This prevents pop-ups from appearing when the cursor is over a unit and obstructing your view. All other controls work as usual while Shift is held down. To view a unit’s status pop-up, simply release Shift while the cursor is over that unit.
 - The **Aggressive** and **Charge** tactics are effective for units in favorable situations, such as when they outnumber their opponents or have a terrain advantage. The **Defensive** and **Withdraw** tactics are effective for units at a disadvantage.
+- **Ctrl + left-click** toggles between dot and animation display modes.
+- **Ctrl + mouse wheel** changes the map zoom level.
 
 !!! warning "Important"
     Online multiplayer mode is only available in the latest version of the game.
