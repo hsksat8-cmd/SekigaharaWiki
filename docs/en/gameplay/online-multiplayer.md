@@ -11,7 +11,7 @@ In Sekigahara: What-If Battle Simulator's online multiplayer mode, you face anot
 
 This demo shows a match against the AI, illustrating the controls and how battles unfold in online multiplayer mode. Matches between human players offer even deeper tactical gameplay.
 
-[Watch the demo on YouTube](https://youtu.be/gFz0dzRG5bM?si=P4KBsRAsK2-dQNLy)
+[Watch the demo on YouTube](https://youtu.be/MXLlMQuYwPA?si=C8JbDhF0ETIxIddb)
 
 ## Tips
 
